@@ -95,6 +95,40 @@ import Testing
         #expect(CoverLookup.key(title: "A", artist: "B", album: "C") != CoverLookup.key(title: "A2", artist: "B", album: "C"))
     }
 
+    @Test func aStyleOnlyShownIsNotSaved() {
+        let defaults = UserDefaults.standard
+        let saved = defaults.object(forKey: "studioScene")
+        defer { defaults.set(saved, forKey: "studioScene") }
+        let player = LyricPlayer()
+        player.scene = .neon
+        #expect(defaults.string(forKey: "studioScene") == "neon")
+        // The tour's styles going by: on screen, not in the listener's settings.
+        player.preview(.paper)
+        #expect(player.scene == .paper)
+        #expect(defaults.string(forKey: "studioScene") == "neon")
+        // A pick is saved as before.
+        player.scene = .karaoke
+        #expect(defaults.string(forKey: "studioScene") == "karaoke")
+    }
+
+    @Test func eachUserOfTheMacHasTheirOwnHandOffFolder() {
+        #expect(HandOff.folder.path == "/Users/Shared/Lyricly-\(getuid())")
+        #expect(CoverLookup.folder.path == "/Users/Shared/Lyricly-\(getuid())/covers")
+    }
+
+    /// `LYRICLY_LENGTH_PROBE=1`: a song with no length, as a radio stream has none, through the real
+    /// catalogue. It used to be refused outright; now the searches run and find it.
+    @Test func aSongWithNoLengthStillFindsLyrics() async throws {
+        guard ProcessInfo.processInfo.environment["LYRICLY_LENGTH_PROBE"] != nil else { return }
+        let folder = FileManager.default.temporaryDirectory.appendingPathComponent("lyricly-length-\(UUID().uuidString)")
+        defer { try? FileManager.default.removeItem(at: folder) }
+        let provider = SyncedLyricsProvider(shelf: LyricsShelf(folder: folder), localFolder: folder.appendingPathComponent("own"))
+        let track = SpotifyTrack(title: "Bohemian Rhapsody", artist: "Queen", album: "", artworkURL: nil, position: 0, duration: 0, isPlaying: true)
+        let lyrics = try await provider.fetch(for: track)
+        print("length probe: \(lyrics.lines.filter { !$0.text.isEmpty }.count) sung lines, \(lyrics.precision)")
+        #expect(lyrics.lines.contains { !$0.text.isEmpty })
+    }
+
     @Test func theListenerChoosesTheirMusicApp() {
         // Only with the Music app closed: then nothing is sent to it, and no permission is asked of the test.
         guard !MusicService.appleMusic.isRunning else { return }

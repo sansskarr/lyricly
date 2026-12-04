@@ -491,10 +491,19 @@ final class LyricPlayer: ObservableObject {
     @Published var scene: SceneStyle = .visual {
         didSet {
             guard scene != oldValue else { return }
-            UserDefaults.standard.set(scene.rawValue, forKey: "studioScene")
+            if !previewingScene { UserDefaults.standard.set(scene.rawValue, forKey: "studioScene") }
             applyLook()
             persistSnapshot()
         }
+    }
+    private var previewingScene = false
+
+    /// Shows a style without making it the listener's saved choice. The tour's styles change by
+    /// themselves until one is picked, and a style nobody picked must not survive quitting.
+    func preview(_ style: SceneStyle) {
+        previewingScene = true
+        scene = style
+        previewingScene = false
     }
     /// The look on screen: the current style's own. Changing style swaps all of these together.
     @Published private(set) var palette: StudioPalette = .album
@@ -559,6 +568,8 @@ final class LyricPlayer: ObservableObject {
     private var spotifyConnectionTask: Task<Void, Never>?
     private var spotifySessionID = UUID()
     private var spotifyRefreshInFlight = false
+    /// Readings of the music app that have failed in a row.
+    private var failedReadings = 0
     @Published private(set) var spotifyIsConnecting = false
     private let spotify = SpotifyPlaybackProvider()
     /// A cover found for an Apple Music song, which arrives after the song does, and the search for it.
@@ -872,6 +883,7 @@ final class LyricPlayer: ObservableObject {
             let wasPlaying = isPlaying && wasConnected
             if didChangeTrack || abs(track.position - shown) > 1.5 { playbackRevision += 1 }
             // Publish only what changed: this runs every 1.5 seconds and each publish redraws the window.
+            failedReadings = 0
             if !spotifyIsConnected { spotifyIsConnected = true }
             if spotifyProblem != nil { spotifyProblem = nil }
             if trackTitle != track.title { trackTitle = track.title }
@@ -910,10 +922,14 @@ final class LyricPlayer: ObservableObject {
                 visualTags = ""
                 loadLyrics(for: track)
             } else if lengthArrived {
-                loadLyrics(for: track)
+                loadLyrics(for: track, keepingWhatIsShown: true)
             }
             persistSnapshot()
         case .failure(let error):
+            // One reading can fail as the music app moves between songs. While a song is on, a single
+            // failure changes nothing: the clock carries on, and only a second in a row is believed.
+            failedReadings += 1
+            if wasConnected, failedReadings < 2 { return }
             if spotifyProblem != error { spotifyProblem = error }
             let status = error.description(for: service)
             if spotifyStatus != status { spotifyStatus = status }
@@ -927,16 +943,21 @@ final class LyricPlayer: ObservableObject {
         }
     }
 
-    private func loadLyrics(for track: SpotifyTrack, fresh: Bool = false) {
+    /// `keepingWhatIsShown`: a second look for the same song, made once its length is known. Lyrics
+    /// already on screen stay there until the answer comes, and stay if it does not.
+    private func loadLyrics(for track: SpotifyTrack, fresh: Bool = false, keepingWhatIsShown: Bool = false) {
         lyricsTask?.cancel()
         let requestID = UUID()
         lyricRequestID = requestID
-        lyricLines = []
-        lyricTimingPrecision = .line
-        lyricsAvailable = false
-        lyricsLookupInProgress = true
-        lyricsState = .finding
-        lyricsStatus = "Finding timed lyrics…"
+        let quiet = keepingWhatIsShown && lyricsAvailable
+        if !quiet {
+            lyricLines = []
+            lyricTimingPrecision = .line
+            lyricsAvailable = false
+            lyricsLookupInProgress = true
+            lyricsState = .finding
+            lyricsStatus = "Finding timed lyrics…"
+        }
         lyricsTask = Task { [weak self] in
             do {
                 guard let provider = self?.lyrics else { return }
@@ -945,6 +966,8 @@ final class LyricPlayer: ObservableObject {
                     await self?.showLyricsRecovery(requestID: requestID)
                 }
                 guard !Task.isCancelled, let self, self.lyricRequestID == requestID else { return }
+                // The same lyrics again change nothing on screen; the line being sung is not started over.
+                let unchanged = quiet && document.lines == self.lyricLines && document.precision == self.lyricTimingPrecision
                 self.lyricsLookupInProgress = false
                 self.lyricLines = document.lines
                 self.lyricTimingPrecision = document.precision
@@ -954,10 +977,12 @@ final class LyricPlayer: ObservableObject {
                 self.lyricsStatus = document.precision == .word
                     ? "Timed word by word, from \(document.providerName)."
                     : "Timed line by line, from \(document.providerName). Words are paced by their length."
-                self.playbackRevision += 1
+                if !unchanged { self.playbackRevision += 1 }
                 self.persistSnapshot()
             } catch {
                 guard !Task.isCancelled, let self, self.lyricRequestID == requestID else { return }
+                // A second look that finds nothing leaves the first look's lyrics where they are.
+                if quiet { return }
                 self.lyricsLookupInProgress = false
                 self.lyricsAvailable = false
                 switch error as? LyricsLookupError {

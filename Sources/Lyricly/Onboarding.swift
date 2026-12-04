@@ -453,7 +453,10 @@ private struct FilmMusic: View {
         case .demo: MusicCopy.disclosure
         case .connecting: "Looking for the song that is playing. If macOS asks whether Lyricly may control \(player.service.name), choose Allow."
         case .needsAttention: player.problemDescription ?? player.spotifyStatus
-        case .waiting: "Connected. Play a song in \(player.service.name) and Lyricly picks it up by itself; until then the demo song keeps the picture moving."
+        case .waiting:
+            player.spotifyIsConnected
+                ? "Connected. Play a song in \(player.service.name) and Lyricly carries on."
+                : "Lyricly is now waiting for \(player.service.name). Play a song there and it is picked up by itself. The first time, macOS asks whether Lyricly may control \(player.service.name): choose Allow. Until then the demo song keeps the picture moving."
         case .live: "Whatever you play from now on, Lyricly finds its lyrics and performs them. Your own .lrc files work too: click the song\u{2019}s name in the app."
         }
     }
@@ -522,7 +525,7 @@ private struct FilmStyles: View {
             while !Task.isCancelled {
                 try? await Task.sleep(for: .seconds(3.2))
                 guard !Task.isCancelled, surfing, !reduceMotion, LaunchOptions.tourPace == nil else { continue }
-                advance(by: 1)
+                advance(by: 1, saving: false)
             }
         }
     }
@@ -554,9 +557,10 @@ private struct FilmStyles: View {
                              startPoint: .leading, endPoint: .trailing))
     }
 
-    private func advance(by offset: Int) {
+    private func advance(by offset: Int, saving: Bool = true) {
         guard let index = styles.firstIndex(of: player.scene) else { return }
-        player.scene = styles[(index + offset + styles.count) % styles.count]
+        let style = styles[(index + offset + styles.count) % styles.count]
+        if saving { player.scene = style } else { player.preview(style) }
     }
 
     private func step(_ offset: Int) {
@@ -892,7 +896,7 @@ private struct FilmBeyond: View {
             KineticLine(text: "Take it everywhere.", size: compact ? 36 : 48).padding(.top, 10)
             HStack(alignment: .top, spacing: compact ? 12 : 18) {
                 ScreenCard(picture: picture, style: player.scene, kind: .full, compact: compact, delay: 0.10,
-                           title: "Full screen", detail: "The song fills a screen, with nothing else on it. Escape brings you back.") {
+                           title: "Full screen", detail: "The song fills a screen, with nothing else on it: your second display if you have one. Escape brings you back.") {
                     FilmButton(title: "Try It", key: nil, prominent: false) { CreatorStageController.shared.open(player: player) }
                     KeyCaps(keys: ["\u{21E7}", "\u{2318}", "F"])
                 }

@@ -58,6 +58,13 @@ struct LyricSnapshot: Codable, Equatable {
     }
 }
 
+/// Where the app leaves things for the screen saver. The screen saver runs in another process with its
+/// own idea of the home folder, so the place has to be the same absolute path for both; and it is one
+/// folder for each user of the Mac, because a folder the first user made is closed to the second.
+enum HandOff {
+    static var folder: URL { URL(fileURLWithPath: "/Users/Shared/Lyricly-\(getuid())", isDirectory: true) }
+}
+
 @MainActor
 enum LyricSnapshotStore {
     private static let preferenceDomain = "xyz.lyricly.app"
@@ -70,9 +77,10 @@ enum LyricSnapshotStore {
     /// A public, machine-local hand-off location.  A screen saver runs in a
     /// different process from the app (and can run while the session is locked),
     /// so Application Support is not a dependable shared location.
-    private static var sharedFileURL: URL {
-        URL(fileURLWithPath: "/Users/Shared/Lyricly/now-playing.json")
-    }
+    private static var sharedFileURL: URL { HandOff.folder.appendingPathComponent("now-playing.json") }
+
+    /// Where builds before the folder was made per user left the hand-off. Still read, never written.
+    private static var earlierSharedFileURL: URL { URL(fileURLWithPath: "/Users/Shared/Lyricly/now-playing.json") }
 
     private static var legacyFileURL: URL {
         let base = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
@@ -148,7 +156,7 @@ enum LyricSnapshotStore {
            let snapshot = try? JSONDecoder().decode(LyricSnapshot.self, from: data) {
             candidates.append(snapshot)
         }
-        for fileURL in [sharedFileURL, legacyFileURL] {
+        for fileURL in [sharedFileURL, earlierSharedFileURL, legacyFileURL] {
             guard let data = try? Data(contentsOf: fileURL),
                   let snapshot = try? JSONDecoder().decode(LyricSnapshot.self, from: data) else { continue }
             candidates.append(snapshot)

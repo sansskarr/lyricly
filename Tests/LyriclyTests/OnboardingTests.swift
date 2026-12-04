@@ -91,6 +91,115 @@ import Testing
         #expect(NSAppleScript(source: script)?.compileAndReturnError(&error) == true, "\(String(describing: error))")
     }
 
+    /// The centre of the scene's white button, in points from the window's bottom left: the largest solid
+    /// white pill the height of a tour button. Found in the picture, the way a listener finds it.
+    private func whiteButton(in host: NSView) throws -> NSPoint? {
+        host.layoutSubtreeIfNeeded()
+        let bitmap = try #require(host.bitmapImageRepForCachingDisplay(in: host.bounds))
+        host.cacheDisplay(in: host.bounds, to: bitmap)
+        let scale = Double(bitmap.pixelsWide) / Double(host.bounds.width)
+        let step = 2, columns = bitmap.pixelsWide / step, rows = bitmap.pixelsHigh / step
+        var white = [Bool](repeating: false, count: columns * rows)
+        for row in 0..<rows {
+            for column in 0..<columns {
+                guard let colour = bitmap.colorAt(x: column * step, y: row * step)?.usingColorSpace(.deviceRGB) else { continue }
+                // Near white: the button is shaded a little toward one corner when its window is the key one.
+                white[row * columns + column] = colour.redComponent > 0.86 && colour.greenComponent > 0.86 && colour.blueComponent > 0.86
+            }
+        }
+        var seen = [Bool](repeating: false, count: columns * rows)
+        var best: (area: Int, x: Double, y: Double)?
+        for start in white.indices where white[start] && !seen[start] {
+            var queue = [start], minX = columns, maxX = 0, minY = rows, maxY = 0, area = 0
+            seen[start] = true
+            while let cell = queue.popLast() {
+                let x = cell % columns, y = cell / columns
+                area += 1; minX = min(minX, x); maxX = max(maxX, x); minY = min(minY, y); maxY = max(maxY, y)
+                for (dx, dy) in [(1, 0), (-1, 0), (0, 1), (0, -1)] {
+                    let nx = x + dx, ny = y + dy
+                    guard nx >= 0, ny >= 0, nx < columns, ny < rows, white[ny * columns + nx], !seen[ny * columns + nx] else { continue }
+                    seen[ny * columns + nx] = true
+                    queue.append(ny * columns + nx)
+                }
+            }
+            let width = Double(maxX - minX + 1) * Double(step) / scale, height = Double(maxY - minY + 1) * Double(step) / scale
+            let solid = Double(area) / Double((maxX - minX + 1) * (maxY - minY + 1))
+            // A tour button: 44 points tall, wider than it is tall, and mostly filled (its label is the gap).
+            guard height > 38, height < 50, width > 110, width < 320, solid > 0.6 else { continue }
+            if best == nil || area > best!.area {
+                best = (area, Double(minX + maxX + 1) / 2 * Double(step) / scale, Double(minY + maxY + 1) / 2 * Double(step) / scale)
+            }
+        }
+        // The picture counts rows from the top; the window counts points from the bottom.
+        return best.map { NSPoint(x: $0.x, y: Double(host.bounds.height) - $0.y) }
+    }
+
+    /// `LYRICLY_TOUR_WALK=1` goes through the whole tour the way a listener does: it finds each scene's
+    /// white button in the picture and clicks it, from Get Started to Start Listening. The window is real
+    /// but placed far off any display. The music scene is stepped past without a click, because its white
+    /// button is Connect, and connecting from a test would ask macOS for control of the listener's music app.
+    @Test func theTourCanBeWalkedByClicking() async throws {
+        guard ProcessInfo.processInfo.environment["LYRICLY_TOUR_WALK"] != nil else { return }
+        let defaults = UserDefaults.standard
+        defer { for key in ["tourStep", "welcomeDone", "stageMinimised", "sidebarVisible"] { defaults.removeObject(forKey: key) } }
+        defaults.set(TourStep.welcome.rawValue, forKey: "tourStep")
+        defaults.set(false, forKey: "welcomeDone")
+        defaults.set(false, forKey: "stageMinimised")
+        let size = NSSize(width: 1320, height: 820)
+        let player = LyricPlayer()
+        let host = NSHostingView(rootView: StudioWindow().environmentObject(player).frame(width: size.width, height: size.height))
+        let window = NSWindow(contentRect: NSRect(origin: NSPoint(x: -20_000, y: -20_000), size: size), styleMask: [.borderless], backing: .buffered, defer: false)
+        window.contentView = host
+        window.orderFrontRegardless()
+        defer { window.orderOut(nil) }
+
+        func click(_ point: NSPoint) async throws {
+            for kind in [NSEvent.EventType.leftMouseDown, .leftMouseUp] {
+                let event = try #require(NSEvent.mouseEvent(with: kind, location: point, modifierFlags: [], timestamp: ProcessInfo.processInfo.systemUptime,
+                                                            windowNumber: window.windowNumber, context: nil, eventNumber: 0, clickCount: 1, pressure: 1))
+                window.sendEvent(event)
+                try await Task.sleep(for: .milliseconds(80))
+            }
+        }
+
+        var walked: [String] = []
+        for step in TourStep.allCases {
+            #expect(defaults.integer(forKey: "tourStep") == step.rawValue, "expected to be on \(step.slug)")
+            // Scenes arrive with an animation, and the opening's button fades in after half a second.
+            // The styles scene also draws two dozen thumbnails before it settles.
+            try await Task.sleep(for: .seconds(step == .welcome ? 2.6 : (step == .styles ? 5 : 1.8)))
+            if step == .music {
+                defaults.set(TourStep.styles.rawValue, forKey: "tourStep")
+                walked.append("music (stepped past)")
+                continue
+            }
+            // As if the listener tried the Now Playing card in the tour and left it on.
+            if step == .ready { defaults.set(true, forKey: "stageMinimised"); try await Task.sleep(for: .seconds(0.8)) }
+            var found = try whiteButton(in: host)
+            if found == nil {
+                // Give a slow scene one more moment, and leave a picture behind if it still has no button.
+                try await Task.sleep(for: .seconds(3))
+                found = try whiteButton(in: host)
+            }
+            if found == nil, let bitmap = host.bitmapImageRepForCachingDisplay(in: host.bounds) {
+                host.cacheDisplay(in: host.bounds, to: bitmap)
+                try? bitmap.representation(using: .png, properties: [:])?
+                    .write(to: FileManager.default.temporaryDirectory.appendingPathComponent("lyricly-tour-walk-\(step.slug).png"))
+            }
+            let button = try #require(found, "no white button found on \(step.slug)")
+            try await click(button)
+            try await Task.sleep(for: .seconds(0.6))
+            walked.append("\(step.slug) at (\(Int(button.x)), \(Int(button.y)))")
+        }
+        print("tour walk: \(walked.joined(separator: " > "))")
+        // Start Listening ends the tour, marks the welcome done, and a first run leaves the sidebar open.
+        #expect(defaults.integer(forKey: "tourStep") == -1)
+        #expect(defaults.bool(forKey: "welcomeDone"))
+        #expect(defaults.bool(forKey: "sidebarVisible"))
+        // And a first run ends on the visuals, whatever was tried along the way.
+        #expect(!defaults.bool(forKey: "stageMinimised"))
+    }
+
     /// `LYRICLY_TOUR_PROBE=<folder>` draws the window on every step of the tour, offscreen, for looking at.
     /// `LYRICLY_TOUR_SIZE=WxH` changes the window size.
     @Test func tourProbe() async throws {

@@ -12,7 +12,7 @@ import Foundation
         var studioStates = 0
         var studioSummary = ""
         var afterglowStates = 0
-        let file = URL(fileURLWithPath: "/Users/Shared/Lyricly/now-playing.json")
+        let file = URL(fileURLWithPath: "/Users/Shared/Lyricly-\(getuid())/now-playing.json")
         for _ in 0..<120 {
             if let snapshot = LyricSnapshotStore.read() {
                 guard snapshot.isFresh() else { throw failure("Stale state reached the saver reader") }

@@ -103,6 +103,9 @@ struct StudioWindow: View {
         if firstRun {
             savedSidebarVisible = true
             savedTab = SidebarTab.styles.rawValue
+            // The tour asks a new listener to try the Now Playing card. Their first sight of the app
+            // itself is still the style they chose; someone seeing the tour again keeps their own view.
+            UserDefaults.standard.set(false, forKey: "stageMinimised")
         }
     }
 
@@ -201,7 +204,7 @@ struct StudioWindow: View {
                     Spacer()
                     if tour == nil {
                     GlassButton(symbol: "arrow.up.left.and.arrow.down.right", title: "Full Screen",
-                                help: "Fill a screen with the song (Shift-Command-F). Press Escape to come back.") {
+                                help: "Fill a screen with the song (Shift-Command-F): your second display if you have one. Press Escape to come back.") {
                         CreatorStageController.shared.open(player: player)
                     }
                     }
@@ -1031,6 +1034,9 @@ private struct PaletteSwatch: View {
     @Published private var images: [SceneStyle: NSImage] = [:]
     private var drawn: [SceneStyle: StyleLook] = [:]
     private var pending: [SceneStyle: Task<Void, Never>] = [:]
+    /// The drawing before this one. Each thumbnail is a full render on the main thread; two dozen in a
+    /// row stalled the window just as the gallery was arriving, so they queue and leave gaps.
+    private var lastDrawing: Task<Void, Never>?
 
     func image(for style: SceneStyle, look: StyleLook) -> NSImage? {
         if drawn[style] != look, pending[style] == nil || drawn[style] == nil {
@@ -1044,15 +1050,20 @@ private struct PaletteSwatch: View {
     private func schedule(_ style: SceneStyle, _ look: StyleLook) {
         pending[style]?.cancel()
         let first = images[style] == nil
-        pending[style] = Task { @MainActor [weak self] in
-            // A slider sends many looks in a row; draw the one it settles on.
-            if !first { try? await Task.sleep(for: .milliseconds(220)) } else { await Task.yield() }
+        let before = lastDrawing
+        let drawing = Task { @MainActor [weak self] in
+            await before?.value
+            // A slider sends many looks in a row; draw the one it settles on. A first drawing only waits
+            // long enough for the window to draw a frame or two of its own.
+            try? await Task.sleep(for: .milliseconds(first ? 40 : 220))
             guard !Task.isCancelled, let self else { return }
             let image = Self.render(style, look)
             self.drawn[style] = look
             self.pending[style] = nil
             if let image { self.images[style] = image }
         }
+        pending[style] = drawing
+        lastDrawing = drawing
     }
 
     static func render(_ style: SceneStyle, _ look: StyleLook) -> NSImage? {

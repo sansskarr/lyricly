@@ -352,7 +352,11 @@ actor SyncedLyricsProvider: TimedLyricsProviding {
         }
         func settled() -> Bool { readable.contains { $0.share >= 0.8 } }
 
-        if let exact = try await record(path: "get", [("track_name", track.title), ("artist_name", track.artist),
+        // The exact question needs the song's length. A song that has none yet, or never will (a radio
+        // stream), is not asked that way: the catalogue refuses a length of nothing, and the searches below
+        // do not need one.
+        if track.duration >= 1,
+           let exact = try await record(path: "get", [("track_name", track.title), ("artist_name", track.artist),
                                                       ("album_name", track.album), ("duration", String(Int(track.duration)))]) {
             take([exact], trusted: true)
         }
@@ -387,7 +391,9 @@ actor SyncedLyricsProvider: TimedLyricsProviding {
     private func record(path: String, _ items: [(String, String)]) async throws -> Record? {
         let (data, response) = try await request(url(path, items))
         guard let http = response as? HTTPURLResponse else { throw LyricsLookupError.network }
-        if http.statusCode == 404 { return nil }
+        // 400: the catalogue could not make sense of the question. That is "no exact entry", and the
+        // searches still deserve their turn; it is not the catalogue being out of reach.
+        if http.statusCode == 404 || http.statusCode == 400 { return nil }
         guard http.statusCode == 200 else { throw LyricsLookupError.server(http.statusCode) }
         return try? JSONDecoder().decode(Record.self, from: data)
     }

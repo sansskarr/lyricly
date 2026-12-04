@@ -78,12 +78,14 @@ Some tests are review aids that only run when asked, and write pictures to a fol
 - To find lyrics it sends the song's title, artist, album and length to LRCLIB.
 - It downloads the cover. For Apple Music, a song with no cover in the Music app is looked up in Apple's catalogue by artist and title.
 - Nothing else leaves the Mac. There are no accounts and no analytics.
+- On the Mac itself, what is playing is handed to the screen saver through a named pasteboard and a file in `/Users/Shared`. Other apps you run could read the song and lyric line from the pasteboard.
 
 ## Known limits
 
 - **Not notarised.** macOS blocks the first launch on another Mac until it is allowed in System Settings. The screen saver may not load on another Mac for the same reason; when macOS has marked it that way, Lyricly says so instead of reporting it as simply installed.
 - **The screen saver needs the app open.** It performs what the app is playing.
-- **The lock screen view uses a private macOS interface.** It is off by default, has a Preview button, and may stop working in a future macOS.
+- **The lock screen view uses a private macOS interface.** It is off by default, has a Preview button, and may stop working in a future macOS. With more than one display it covers only the main one.
+- **Full screen uses your second display** if you have one, and the display the window is on otherwise.
 - **Lyrics depend on what exists.** Many songs have line timings only, and some have none. Word timings that turn out to be junk are refused.
 - **Apple Music is new.** Songs, covers, timing and lyrics have been seen working; radio streams and play, pause and skip have not been exercised yet.
 - **Only English and Hindi have been checked** for overflow and crowding across the styles.

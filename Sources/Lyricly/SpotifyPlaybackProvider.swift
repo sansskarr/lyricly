@@ -263,7 +263,7 @@ enum CoverLookup {
     }
 
     /// Beside the screen saver's hand-off file, because the screen saver has to be able to read the cover too.
-    static var folder: URL { URL(fileURLWithPath: "/Users/Shared/Lyricly/covers", isDirectory: true) }
+    static var folder: URL { HandOff.folder.appendingPathComponent("covers", isDirectory: true) }
 
     static func store(_ data: Data, for key: String) -> URL? {
         let url = folder.appendingPathComponent(key)
