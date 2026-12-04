@@ -129,6 +129,26 @@ import Testing
                 // Thumbnails are drawn a little after the strip asks for them.
                 try await Task.sleep(for: .seconds(step == .styles ? 2.6 : 2.0))
                 try capture(host, "tour-\(step.rawValue)-\(step.slug)\(card ? "-card" : "").png")
+                // `LYRICLY_TOUR_CLICK=x,y` clicks the window there (points from the bottom left), to prove a
+                // control under the tour can be reached, and draws what follows.
+                if let click = ProcessInfo.processInfo.environment["LYRICLY_TOUR_CLICK"]?.split(separator: ",").compactMap({ Double($0) }), click.count == 2 {
+                    let before = UserDefaults.standard.bool(forKey: "stageMinimised")
+                    // A click only reaches a window that is on screen. It is put far off any display for that.
+                    window.setFrameOrigin(NSPoint(x: -20_000, y: -20_000))
+                    window.orderFrontRegardless()
+                    try await Task.sleep(for: .milliseconds(300))
+                    for kind in [NSEvent.EventType.leftMouseDown, .leftMouseUp] {
+                        if let event = NSEvent.mouseEvent(with: kind, location: NSPoint(x: click[0], y: click[1]), modifierFlags: [],
+                                                          timestamp: ProcessInfo.processInfo.systemUptime, windowNumber: window.windowNumber,
+                                                          context: nil, eventNumber: 0, clickCount: 1, pressure: 1) {
+                            window.sendEvent(event)
+                        }
+                        try await Task.sleep(for: .milliseconds(80))
+                    }
+                    try await Task.sleep(for: .seconds(1.2))
+                    print("tour click at \(click): Now Playing card was \(before), is now \(UserDefaults.standard.bool(forKey: "stageMinimised")); tour step was \(step.rawValue), is now \(UserDefaults.standard.integer(forKey: "tourStep"))")
+                    try capture(host, "tour-\(step.rawValue)-\(step.slug)\(card ? "-card" : "")-after-click.png")
+                }
             }
             window.contentView = nil
         }

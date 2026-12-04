@@ -747,94 +747,88 @@ private struct LetterChip: View {
 
 // MARK: Views
 
-/// The two ways to watch, learned by doing it: the cover puts the animation away for the Now Playing
-/// card, and the album on the card brings the animation back. This is the real switch, on the real
-/// picture, and what the listener leaves it on is what they keep.
+/// A ring going out from something: this is the thing to click.
+struct PulseRing<Outline: Shape>: View {
+    let shape: Outline
+    var reach: CGFloat = 1.5
+    @State private var pulse = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        shape
+            .stroke(Color.white.opacity(0.9), lineWidth: 2)
+            .scaleEffect(pulse && !reduceMotion ? reach : 1)
+            .opacity(pulse && !reduceMotion ? 0 : 1)
+            .animation(reduceMotion ? nil : .easeOut(duration: 1.6).repeatForever(autoreverses: false), value: pulse)
+            .onAppear { pulse = true }
+            .allowsHitTesting(false)
+    }
+}
+
+/// The two ways to watch, taught on the real controls, where they really are. With the visuals on, the
+/// way to Now Playing is the cover in the bar at the foot of the picture; on the Now Playing card, the
+/// way back is the album. The scene shows that bar in its place, rings whichever one applies and says
+/// which it is. What the listener leaves it on is what they keep.
 private struct FilmViews: View {
-    @EnvironmentObject private var player: LyricPlayer
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @AppStorage("stageMinimised") private var showingCard = false
     let compact: Bool
     let back: () -> Void
     let next: () -> Void
-    @State private var pulse = false
-    @State private var hovered = false
+    @State private var nudge = false
 
     var body: some View {
-        VStack(spacing: 0) {
-            Spacer(minLength: 0)
-            HStack(alignment: .center, spacing: compact ? 16 : 24) {
-                coverSwitch
+        GeometryReader { geometry in
+            ZStack {
+                // The arrow over the bar's cover, bottom left: the one place to click to change views.
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(showingCard ? "This cover brings the visuals back too" : "Click this cover for Now Playing")
+                        .font(.system(size: 13, weight: .semibold))
+                        .padding(.horizontal, 14).frame(height: 34)
+                        .background(Color.black.opacity(0.74), in: Capsule())
+                        .overlay(Capsule().stroke(Color.white.opacity(0.28), lineWidth: 1))
+                    Image(systemName: "arrow.down")
+                        .font(.system(size: 17, weight: .heavy))
+                        .padding(.leading, 17)
+                        .offset(y: nudge && !reduceMotion ? 5 : 0)
+                        .animation(reduceMotion ? nil : .easeInOut(duration: 0.7).repeatForever(autoreverses: true), value: nudge)
+                }
+                .shadow(color: .black.opacity(0.5), radius: 10, y: 4)
+                .padding(.leading, 24).padding(.bottom, 80)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
+                .allowsHitTesting(false)
+
+                // The narration, bottom right, clear of the bar it is about.
                 VStack(alignment: .leading, spacing: 6) {
                     Kicker(text: showingCard ? "Two ways to watch \u{00B7} Now Playing" : "Two ways to watch \u{00B7} the visuals")
-                    KineticLine(text: showingCard ? "Click the album." : "Click the cover.", size: compact ? 28 : 36, alignment: .leading)
+                    KineticLine(text: showingCard ? "The album takes you back." : "Now Playing is one click away.",
+                                size: compact ? 24 : 29, alignment: .leading)
                         .id(showingCard)
                     Text(showingCard
-                         ? "That is Now Playing: the song, the lyric in lines, and play, pause and skip. The album above, or the cover here, brings the visuals back."
-                         : "The cover puts the visuals away and shows what is playing, with play, pause and skip. Try it.")
-                        .font(.system(size: 12.5)).foregroundStyle(Color.white.opacity(0.7))
+                         ? "This is Now Playing: the song, its lyric in lines, and play, pause and skip. Click the album for the visuals."
+                         : "The small cover at the bottom left of the picture puts the visuals away and shows what is playing. Try it.")
+                        .font(.system(size: 12.5)).foregroundStyle(Color.white.opacity(0.72))
                         .lineSpacing(2).fixedSize(horizontal: false, vertical: true)
-                        .frame(maxWidth: 470, alignment: .leading)
-                    Text("In the app the cover sits bottom left, beside the song\u{2019}s name. In full screen and on the lock screen it is the small cover in the bottom corner. Whichever you leave it on is remembered.")
-                        .font(.system(size: 11.5)).foregroundStyle(Color.white.opacity(0.46))
+                    Text("In full screen and on the lock screen the same cover is the small round one in the bottom right corner. Whichever view you leave on is remembered everywhere.")
+                        .font(.system(size: 11.5)).foregroundStyle(Color.white.opacity(0.48))
                         .lineSpacing(2).fixedSize(horizontal: false, vertical: true)
-                        .frame(maxWidth: 470, alignment: .leading)
                         .padding(.top, 2)
-                }
-                Spacer(minLength: 0)
-                HStack(spacing: 8) {
-                    FilmButton(title: "Back", prominent: false, action: back)
-                    FilmButton(title: "Continue", action: next).keyboardShortcut(.defaultAction)
-                }
-            }
-            .padding(compact ? 16 : 20)
-            .modifier(FilmGlass())
-            .padding(.horizontal, compact ? 14 : 22).padding(.bottom, compact ? 14 : 22)
-        }
-        .onAppear { pulse = true }
-        .animation(reduceMotion ? nil : .spring(response: 0.5, dampingFraction: 0.85), value: showingCard)
-    }
-
-    /// The cover, as it appears on the app's own chip, large enough to be the thing to press.
-    private var coverSwitch: some View {
-        let side: CGFloat = compact ? 76 : 96
-        return Button { showingCard.toggle() } label: {
-            ZStack {
-                // A ring going out from it: this is the thing to press.
-                RoundedRectangle(cornerRadius: side * 0.2, style: .continuous)
-                    .stroke(Color.white.opacity(0.5), lineWidth: 1.5)
-                    .frame(width: side, height: side)
-                    .scaleEffect(pulse && !reduceMotion ? 1.34 : 1)
-                    .opacity(pulse && !reduceMotion ? 0 : 0.9)
-                    .animation(reduceMotion ? nil : .easeOut(duration: 1.7).repeatForever(autoreverses: false), value: pulse)
-                Group {
-                    if player.spotifyIsConnected, let url = player.artworkURL {
-                        AsyncImage(url: url) { $0.resizable().scaledToFill() } placeholder: { DemoCover() }
-                    } else {
-                        DemoCover()
+                    HStack(spacing: 8) {
+                        Spacer(minLength: 0)
+                        FilmButton(title: "Back", prominent: false, action: back)
+                        FilmButton(title: "Continue", action: next).keyboardShortcut(.defaultAction)
                     }
+                    .padding(.top, 10)
                 }
-                .frame(width: side, height: side)
-                .clipShape(RoundedRectangle(cornerRadius: side * 0.17, style: .continuous))
-                .overlay(RoundedRectangle(cornerRadius: side * 0.17, style: .continuous).stroke(Color.white.opacity(hovered ? 0.9 : 0.3), lineWidth: hovered ? 2 : 1))
-                .overlay(alignment: .bottomTrailing) {
-                    // The same mark the chip carries: which way the cover will take you.
-                    Image(systemName: showingCard ? "arrow.up.left.and.arrow.down.right" : "arrow.down.right.and.arrow.up.left")
-                        .font(.system(size: 11, weight: .bold)).foregroundStyle(.white)
-                        .frame(width: 24, height: 24).background(Color.black.opacity(0.7), in: Circle())
-                        .offset(x: 6, y: 6)
-                }
-                .shadow(color: .black.opacity(0.5), radius: 16, y: 8)
-                .scaleEffect(hovered ? 1.05 : 1)
+                .padding(compact ? 16 : 20)
+                .frame(width: max(360, min(520, geometry.size.width - 420)), alignment: .leading)
+                .modifier(FilmGlass())
+                .padding(.trailing, compact ? 14 : 22).padding(.bottom, compact ? 14 : 22)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing)
             }
-            .frame(width: side * 1.36, height: side * 1.36)
-            .contentShape(Rectangle())
         }
-        .buttonStyle(PressableStyle())
-        .onHover { hovered = $0 }
-        .animation(.spring(response: 0.3, dampingFraction: 0.7), value: hovered)
-        .help(showingCard ? "Bring the lyric animation back" : "Put the animation away and show what is playing")
-        .accessibilityLabel(showingCard ? "Show the lyric animation" : "Show now playing")
+        .onAppear { nudge = true }
+        .animation(reduceMotion ? nil : .spring(response: 0.5, dampingFraction: 0.85), value: showingCard)
     }
 }
 

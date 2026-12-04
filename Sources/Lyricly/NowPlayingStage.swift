@@ -16,12 +16,14 @@ struct PerformanceStage: View {
     /// Shows the animation even if the listener has put it away, without changing what they chose: the
     /// tour's steps on styles and colours have nothing to show on the Now Playing card.
     var forcesAnimation = false
+    /// The tour's scene on switching views: the album on the card is ringed and says what it does.
+    var teachesSwitch = false
     @State private var cornerHovered = false
 
     var body: some View {
         ZStack {
             if minimised && !forcesAnimation {
-                NowPlayingCard(showsClock: showsClock, expand: { minimised = false })
+                NowPlayingCard(showsClock: showsClock, teachesSwitch: teachesSwitch, expand: { minimised = false })
                     .transition(.asymmetric(insertion: .opacity.combined(with: .scale(scale: 1.06)), removal: .opacity.combined(with: .scale(scale: 1.10))))
             } else {
                 PlaybackPreview(style: player.scene, isLarge: true, showsTrackIdentity: showsTrackIdentity)
@@ -66,6 +68,7 @@ struct NowPlayingCard: View {
     @EnvironmentObject private var player: LyricPlayer
     /// Only on the lock screen. In a window the Mac's own clock is already in the menu bar.
     var showsClock = false
+    var teachesSwitch = false
     let expand: () -> Void
     @State private var coverHovered = false
 
@@ -97,6 +100,22 @@ struct NowPlayingCard: View {
                                     .overlay(RoundedRectangle(cornerRadius: side * 0.075, style: .continuous).stroke(Color.white.opacity(0.16), lineWidth: 1))
                                     .shadow(color: .black.opacity(0.45), radius: side * 0.09, y: side * 0.035)
                                     .scaleEffect(coverHovered ? 1.02 : 1)
+                                    .overlay {
+                                        if teachesSwitch {
+                                            PulseRing(shape: RoundedRectangle(cornerRadius: side * 0.075, style: .continuous), reach: 1.09)
+                                        }
+                                    }
+                                    .overlay(alignment: .bottom) {
+                                        if teachesSwitch {
+                                            Text("Click the album for the visuals")
+                                                .font(.system(size: 12.5, weight: .semibold)).foregroundStyle(.white)
+                                                .padding(.horizontal, 13).frame(height: 30)
+                                                .background(Color.black.opacity(0.72), in: Capsule())
+                                                .overlay(Capsule().stroke(Color.white.opacity(0.25), lineWidth: 1))
+                                                .padding(.bottom, 14)
+                                                .allowsHitTesting(false)
+                                        }
+                                    }
                                     .contentShape(RoundedRectangle(cornerRadius: side * 0.075, style: .continuous))
                             }
                             .buttonStyle(.plain)

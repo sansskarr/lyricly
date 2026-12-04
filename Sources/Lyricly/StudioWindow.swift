@@ -145,15 +145,17 @@ struct StudioWindow: View {
                 PerformanceStage(showsTrackIdentity: tour == nil && !panelOpen && !controlsShown && !LaunchOptions.isBare,
                                  // The tour shows the animation whatever was chosen, except in the scene that
                                  // teaches the choice itself.
-                                 forcesAnimation: tour != nil && tour != .views)
+                                 forcesAnimation: tour != nil && tour != .views, teachesSwitch: tour == .views)
                     .scaleEffect(stageIsScenery ? 1.12 : (stageIsLifted ? 1.2 : 1))
                     .visualEffect { [lifted = stageIsLifted] content, proxy in content.offset(y: lifted ? -proxy.size.height * 0.10 : 0) }
                     .blur(radius: stageIsScenery ? 46 : 0)
                     .overlay(Color.black.opacity(stageIsScenery ? 0.5 : 0))
             }
             stageControls
-                .opacity(controlsShown && tour == nil && !LaunchOptions.isBare ? 1 : 0)
-                .allowsHitTesting(tour == nil)
+                // The tour hides the window's own controls, except in the scene that teaches one of them:
+                // there the song's bar is shown where it really is, with its cover ringed.
+                .opacity((controlsShown && tour == nil || tour == .views) && !LaunchOptions.isBare ? 1 : 0)
+                .allowsHitTesting(tour == nil || tour == .views)
                 .animation(.easeInOut(duration: reduceMotion ? 0 : 0.35), value: controlsShown)
                 .task { LockScreenController.shared.start(player: player) }
         }
@@ -193,9 +195,11 @@ struct StudioWindow: View {
             VStack(spacing: 0) {
                 HStack(spacing: 8) {
                     Spacer()
+                    if tour == nil {
                     GlassButton(symbol: "arrow.up.left.and.arrow.down.right", title: "Full Screen",
                                 help: "Fill a screen with the song (Shift-Command-F). Press Escape to come back.") {
                         CreatorStageController.shared.open(player: player)
+                    }
                     }
                     // During the tour the guide has the sidebar's place; there is nothing to show or hide.
                     if tour == nil {
@@ -209,9 +213,10 @@ struct StudioWindow: View {
                 .onHover(perform: pointerOverControl)
                 Spacer(minLength: 0)
                 HStack(alignment: .bottom, spacing: 12) {
-                    NowPlayingChip(showingSource: $showingSource, offersConnect: tour == nil).onHover(perform: pointerOverControl)
+                    NowPlayingChip(showingSource: $showingSource, offersConnect: tour == nil, spotlight: tour == .views)
+                        .onHover(perform: pointerOverControl)
                     Spacer(minLength: 0)
-                    if !panelOpen { StyleStepper().onHover(perform: pointerOverControl) }
+                    if !panelOpen, tour == nil { StyleStepper().onHover(perform: pointerOverControl) }
                 }
             }
             .padding(16)
@@ -272,6 +277,8 @@ private struct NowPlayingChip: View {
     @Binding var showingSource: Bool
     /// The tour has its own step for connecting; a second white button on the picture would compete with it.
     var offersConnect = true
+    /// The tour's scene on switching views rings the cover: this is the thing to click.
+    var spotlight = false
     @State private var hovered = false
     @AppStorage("stageMinimised") private var stageMinimised = false
 
@@ -281,6 +288,7 @@ private struct NowPlayingChip: View {
                 TrackArtwork(url: player.spotifyIsConnected ? player.artworkURL : nil)
                     .frame(width: 38, height: 38)
                     .clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
+                    .background { if spotlight { PulseRing(shape: RoundedRectangle(cornerRadius: 9, style: .continuous), reach: 1.9) } }
                     .overlay(alignment: .bottomTrailing) {
                         Image(systemName: stageMinimised ? "arrow.up.left.and.arrow.down.right" : "arrow.down.right.and.arrow.up.left")
                             .font(.system(size: 7.5, weight: .bold)).foregroundStyle(.white)
