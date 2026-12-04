@@ -896,7 +896,7 @@ private struct FilmBeyond: View {
             KineticLine(text: "Take it everywhere.", size: compact ? 36 : 48).padding(.top, 10)
             HStack(alignment: .top, spacing: compact ? 12 : 18) {
                 ScreenCard(picture: picture, style: player.scene, kind: .full, compact: compact, delay: 0.10,
-                           title: "Full screen", detail: "The song fills a screen, with nothing else on it: your second display if you have one. Escape brings you back.") {
+                           title: "Full screen", detail: "The song fills the screen you are on, with nothing else on it. Escape brings you back.") {
                     FilmButton(title: "Try It", key: nil, prominent: false) { CreatorStageController.shared.open(player: player) }
                     KeyCaps(keys: ["\u{21E7}", "\u{2318}", "F"])
                 }

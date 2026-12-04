@@ -204,7 +204,7 @@ struct StudioWindow: View {
                     Spacer()
                     if tour == nil {
                     GlassButton(symbol: "arrow.up.left.and.arrow.down.right", title: "Full Screen",
-                                help: "Fill a screen with the song (Shift-Command-F): your second display if you have one. Press Escape to come back.") {
+                                help: "Fill this screen with the song (Shift-Command-F). Press Escape to come back.") {
                         CreatorStageController.shared.open(player: player)
                     }
                     }

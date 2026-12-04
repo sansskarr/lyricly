@@ -344,7 +344,10 @@ final class CreatorStageController: NSObject, NSWindowDelegate {
         studioWindow = NSApp.windows.first { $0.title == "Lyricly" }
         closingAfterFullscreen = false
         let initialFrame = NSRect(x: 0, y: 0, width: 1_440, height: 900)
-        let targetScreen = NSScreen.screens.first(where: { $0 != NSScreen.main }) ?? NSScreen.main
+        // Full screen opens where the listener is looking: on the display the Lyricly window is on. It used
+        // to go to a second display whenever there was one, which left people who clicked it on a laptop
+        // watching nothing happen.
+        let targetScreen = studioWindow?.screen ?? NSApp.keyWindow?.screen ?? NSScreen.main
         let targetFrame = targetScreen?.visibleFrame ?? initialFrame
         let window = NSWindow(
             contentRect: targetFrame,
