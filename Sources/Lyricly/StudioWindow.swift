@@ -143,9 +143,13 @@ struct StudioWindow: View {
                 Color.black
             } else {
                 PerformanceStage(showsTrackIdentity: tour == nil && !panelOpen && !controlsShown && !LaunchOptions.isBare,
+                                 // The tour's scene on full screen shows the picture as full screen does:
+                                 // no bar, and the round cover in the corner.
+                                 showsCornerButton: tour == .corner,
                                  // The tour shows the animation whatever was chosen, except in the scene that
                                  // teaches the choice itself.
-                                 forcesAnimation: tour != nil && tour != .views, teachesSwitch: tour == .views)
+                                 forcesAnimation: tour != nil && tour != .views && tour != .corner,
+                                 teachesSwitch: tour == .views || tour == .corner)
                     .scaleEffect(stageIsScenery ? 1.12 : (stageIsLifted ? 1.2 : 1))
                     .visualEffect { [lifted = stageIsLifted] content, proxy in content.offset(y: lifted ? -proxy.size.height * 0.10 : 0) }
                     .blur(radius: stageIsScenery ? 46 : 0)

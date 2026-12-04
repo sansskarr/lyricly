@@ -9,11 +9,11 @@ import AppKit
 /// that tilt under the pointer; and the last scene lifts like a curtain onto the app itself. Every control
 /// is a real one, acting on the real picture.
 enum TourStep: Int, CaseIterable, Identifiable {
-    case welcome, music, styles, customise, views, beyond, ready
+    case welcome, music, styles, customise, views, corner, beyond, ready
 
     var id: Int { rawValue }
     /// The scenes after the opening montage.
-    static let guided: [TourStep] = [.music, .styles, .customise, .views, .beyond, .ready]
+    static let guided: [TourStep] = [.music, .styles, .customise, .views, .corner, .beyond, .ready]
 
     /// `--section tour-<slug>` opens the window on that step, for review.
     var slug: String {
@@ -23,6 +23,7 @@ enum TourStep: Int, CaseIterable, Identifiable {
         case .styles: "styles"
         case .customise: "customise"
         case .views: "views"
+        case .corner: "corner"
         case .beyond: "beyond"
         case .ready: "ready"
         }
@@ -35,6 +36,7 @@ enum TourStep: Int, CaseIterable, Identifiable {
         case .styles: "Choose how it performs"
         case .customise: "Make it yours"
         case .views: "Two ways to watch"
+        case .corner: "In full screen"
         case .beyond: "Beyond the window"
         case .ready: "You\u{2019}re set"
         }
@@ -64,8 +66,9 @@ struct OnboardingFilm: View {
                     case .music: FilmMusic(compact: compact, next: { go(.styles) })
                     case .styles: FilmStyles(thumbnails: thumbnails, compact: compact, back: { go(.music) }, next: { go(.customise) })
                     case .customise: FilmLook(compact: compact, back: { go(.styles) }, next: { go(.views) })
-                    case .views: FilmViews(compact: compact, back: { go(.customise) }, next: { go(.beyond) })
-                    case .beyond: FilmBeyond(thumbnails: thumbnails, compact: compact, back: { go(.views) }, next: { go(.ready) })
+                    case .views: FilmViews(inFullScreen: false, compact: compact, back: { go(.customise) }, next: { go(.corner) })
+                    case .corner: FilmViews(inFullScreen: true, compact: compact, back: { go(.views) }, next: { go(.beyond) })
+                    case .beyond: FilmBeyond(thumbnails: thumbnails, compact: compact, back: { go(.corner) }, next: { go(.ready) })
                     case .ready: FilmFinale(compact: compact, back: { go(.beyond) }, finish: finish)
                     }
                 }
@@ -765,51 +768,87 @@ struct PulseRing<Outline: Shape>: View {
     }
 }
 
-/// The two ways to watch, taught on the real controls, where they really are. With the visuals on, the
-/// way to Now Playing is the cover in the bar at the foot of the picture; on the Now Playing card, the
-/// way back is the album. The scene shows that bar in its place, rings whichever one applies and says
-/// which it is. What the listener leaves it on is what they keep.
+/// The two ways to watch, taught on the real controls, where they really are. It takes two scenes,
+/// because the control is in two places. In the window, the way to Now Playing is the cover in the bar
+/// at the foot of the picture. In full screen and on the lock screen there is no bar: it is a small round
+/// cover in the bottom right corner. Each scene shows its own, in its place, ringed and named; on the
+/// Now Playing card, the way back is the album. What the listener leaves it on is what they keep.
 private struct FilmViews: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @AppStorage("stageMinimised") private var showingCard = false
+    /// The second of the two scenes: the picture as it is in full screen and on the lock screen.
+    let inFullScreen: Bool
     let compact: Bool
     let back: () -> Void
     let next: () -> Void
     @State private var nudge = false
 
+    private var pointer: String? {
+        switch (inFullScreen, showingCard) {
+        case (false, false): "Click this cover for Now Playing"
+        case (false, true): "This cover brings the visuals back too"
+        case (true, false): "In full screen, click this round cover"
+        case (true, true): nil
+        }
+    }
+
+    private var kicker: String {
+        let place = inFullScreen ? "Full screen \u{00B7} Lock screen" : "Two ways to watch"
+        return "\(place) \u{00B7} \(showingCard ? "Now Playing" : "the visuals")"
+    }
+
+    private var headline: String {
+        if showingCard { return "The album takes you back." }
+        return inFullScreen ? "Here it is a small round cover." : "Now Playing is one click away."
+    }
+
+    private var explanation: String {
+        switch (inFullScreen, showingCard) {
+        case (false, false): "The small cover at the bottom left of the picture puts the visuals away and shows what is playing. Try it."
+        case (false, true): "This is Now Playing: the song, its lyric in lines, and play, pause and skip. Click the album for the visuals."
+        case (true, false): "There is no bar in full screen or on the lock screen. The round cover in the bottom right corner does the same job: click it for Now Playing."
+        case (true, true): "The same card, and the same way back: click the album for the visuals."
+        }
+    }
+
+    private var footnote: String {
+        inFullScreen
+            ? "The round cover names itself for a few seconds each time the visuals come up, and whenever the pointer is on it. Whichever view you leave on is remembered everywhere."
+            : "Next: full screen and the lock screen, where the same cover looks different."
+    }
+
     var body: some View {
         GeometryReader { geometry in
             ZStack {
-                // The arrow over the bar's cover, bottom left: the one place to click to change views.
-                VStack(alignment: .leading, spacing: 6) {
-                    Text(showingCard ? "This cover brings the visuals back too" : "Click this cover for Now Playing")
-                        .font(.system(size: 13, weight: .semibold))
-                        .padding(.horizontal, 14).frame(height: 34)
-                        .background(Color.black.opacity(0.74), in: Capsule())
-                        .overlay(Capsule().stroke(Color.white.opacity(0.28), lineWidth: 1))
-                    Image(systemName: "arrow.down")
-                        .font(.system(size: 17, weight: .heavy))
-                        .padding(.leading, 17)
-                        .offset(y: nudge && !reduceMotion ? 5 : 0)
-                        .animation(reduceMotion ? nil : .easeInOut(duration: 0.7).repeatForever(autoreverses: true), value: nudge)
+                // The arrow over the real control: the bar's cover bottom left, or the round one bottom right.
+                if let pointer {
+                    VStack(alignment: inFullScreen ? .trailing : .leading, spacing: 6) {
+                        Text(pointer)
+                            .font(.system(size: 13, weight: .semibold))
+                            .padding(.horizontal, 14).frame(height: 34)
+                            .background(Color.black.opacity(0.74), in: Capsule())
+                            .overlay(Capsule().stroke(Color.white.opacity(0.28), lineWidth: 1))
+                        Image(systemName: "arrow.down")
+                            .font(.system(size: 17, weight: .heavy))
+                            .padding(inFullScreen ? .trailing : .leading, inFullScreen ? 18 : 17)
+                            .offset(y: nudge && !reduceMotion ? 5 : 0)
+                            .animation(reduceMotion ? nil : .easeInOut(duration: 0.7).repeatForever(autoreverses: true), value: nudge)
+                    }
+                    .shadow(color: .black.opacity(0.5), radius: 10, y: 4)
+                    .padding(inFullScreen ? .trailing : .leading, 24).padding(.bottom, inFullScreen ? 88 : 80)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: inFullScreen ? .bottomTrailing : .bottomLeading)
+                    .allowsHitTesting(false)
                 }
-                .shadow(color: .black.opacity(0.5), radius: 10, y: 4)
-                .padding(.leading, 24).padding(.bottom, 80)
-                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
-                .allowsHitTesting(false)
 
-                // The narration, bottom right, clear of the bar it is about.
+                // The narration, in the corner the control is not in.
                 VStack(alignment: .leading, spacing: 6) {
-                    Kicker(text: showingCard ? "Two ways to watch \u{00B7} Now Playing" : "Two ways to watch \u{00B7} the visuals")
-                    KineticLine(text: showingCard ? "The album takes you back." : "Now Playing is one click away.",
-                                size: compact ? 24 : 29, alignment: .leading)
+                    Kicker(text: kicker)
+                    KineticLine(text: headline, size: compact ? 24 : 29, alignment: .leading)
                         .id(showingCard)
-                    Text(showingCard
-                         ? "This is Now Playing: the song, its lyric in lines, and play, pause and skip. Click the album for the visuals."
-                         : "The small cover at the bottom left of the picture puts the visuals away and shows what is playing. Try it.")
+                    Text(explanation)
                         .font(.system(size: 12.5)).foregroundStyle(Color.white.opacity(0.72))
                         .lineSpacing(2).fixedSize(horizontal: false, vertical: true)
-                    Text("In full screen and on the lock screen the same cover is the small round one in the bottom right corner. Whichever view you leave on is remembered everywhere.")
+                    Text(footnote)
                         .font(.system(size: 11.5)).foregroundStyle(Color.white.opacity(0.48))
                         .lineSpacing(2).fixedSize(horizontal: false, vertical: true)
                         .padding(.top, 2)
@@ -823,8 +862,8 @@ private struct FilmViews: View {
                 .padding(compact ? 16 : 20)
                 .frame(width: max(360, min(520, geometry.size.width - 420)), alignment: .leading)
                 .modifier(FilmGlass())
-                .padding(.trailing, compact ? 14 : 22).padding(.bottom, compact ? 14 : 22)
-                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing)
+                .padding(.horizontal, compact ? 14 : 22).padding(.bottom, compact ? 14 : 22)
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: inFullScreen ? .bottomLeading : .bottomTrailing)
             }
         }
         .onAppear { nudge = true }

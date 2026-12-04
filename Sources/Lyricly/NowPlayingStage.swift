@@ -19,6 +19,11 @@ struct PerformanceStage: View {
     /// The tour's scene on switching views: the album on the card is ringed and says what it does.
     var teachesSwitch = false
     @State private var cornerHovered = false
+    /// The corner cover says "Now Playing" for a few seconds each time the visuals come up. A bare circle
+    /// in the corner of a full screen does not explain itself.
+    @State private var cornerIntroduced = false
+
+    private var cornerLabelled: Bool { cornerHovered || cornerIntroduced || teachesSwitch }
 
     var body: some View {
         ZStack {
@@ -40,20 +45,40 @@ struct PerformanceStage: View {
                 }
                 if showsCornerButton {
                     Button { minimised = true } label: {
-                        TripCover(url: player.spotifyIsConnected ? player.artworkURL : nil)
-                            .frame(width: 46, height: 46)
-                            .clipShape(Circle())
-                            .overlay(Circle().stroke(Color.white.opacity(0.35), lineWidth: 1))
-                            .shadow(color: .black.opacity(0.4), radius: 10, y: 3)
-                            .opacity(cornerHovered ? 1 : 0.62)
-                            .scaleEffect(cornerHovered ? 1.06 : 1)
-                            .contentShape(Circle())
+                        HStack(spacing: 10) {
+                            if cornerLabelled {
+                                Text("Now Playing")
+                                    .font(.system(size: 13, weight: .semibold)).foregroundStyle(.white)
+                                    .fixedSize()
+                                    .padding(.leading, 16)
+                                    .transition(.opacity)
+                            }
+                            TripCover(url: player.spotifyIsConnected ? player.artworkURL : nil)
+                                .frame(width: 46, height: 46)
+                                .clipShape(Circle())
+                                .overlay(Circle().stroke(Color.white.opacity(0.35), lineWidth: 1))
+                                .background { if teachesSwitch { PulseRing(shape: Circle(), reach: 1.8) } }
+                        }
+                        .padding(cornerLabelled ? 4 : 0)
+                        .background(Color.black.opacity(cornerLabelled ? 0.58 : 0), in: Capsule())
+                        .overlay(Capsule().stroke(Color.white.opacity(cornerLabelled ? 0.22 : 0), lineWidth: 1))
+                        .shadow(color: .black.opacity(0.4), radius: 10, y: 3)
+                        .opacity(cornerLabelled ? 1 : 0.62)
+                        .scaleEffect(cornerHovered ? 1.04 : 1, anchor: .trailing)
+                        .contentShape(Capsule())
                     }
                     .buttonStyle(.plain)
                     .onHover { cornerHovered = $0 }
+                    .animation(reduceMotion ? nil : .spring(response: 0.4, dampingFraction: 0.85), value: cornerLabelled)
+                    .task {
+                        // Named when it arrives, then it steps back to a quiet circle.
+                        cornerIntroduced = true
+                        try? await Task.sleep(for: .seconds(4.5))
+                        cornerIntroduced = false
+                    }
                     .help("Put the animation away and show what is playing")
                     .accessibilityLabel("Show now playing")
-                    .padding(26)
+                    .padding(cornerLabelled ? 22 : 26)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing)
                     .transition(.opacity)
                 }
