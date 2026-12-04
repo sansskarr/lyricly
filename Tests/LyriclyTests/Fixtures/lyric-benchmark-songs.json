@@ -1,0 +1,722 @@
+[
+ {
+  "title": "Blinding Lights",
+  "artist": "The Weeknd",
+  "album": "After Hours",
+  "duration": 200.046,
+  "old": "word",
+  "new": "word",
+  "query": "Blinding Lights The Weeknd"
+ },
+ {
+  "title": "Shape of You",
+  "artist": "Ed Sheeran",
+  "album": "÷ (Deluxe)",
+  "duration": 233.713,
+  "old": "line",
+  "new": "line",
+  "query": "Shape of You Ed Sheeran"
+ },
+ {
+  "title": "Bohemian Rhapsody",
+  "artist": "Queen",
+  "album": "A Night At The Opera (Deluxe Edition)",
+  "duration": 354.32,
+  "old": "line",
+  "new": "word",
+  "query": "Bohemian Rhapsody Queen"
+ },
+ {
+  "title": "Hotel California",
+  "artist": "Eagles",
+  "album": "Hotel California",
+  "duration": 391.357,
+  "old": "line",
+  "new": "word",
+  "query": "Hotel California Eagles"
+ },
+ {
+  "title": "Billie Jean",
+  "artist": "Michael Jackson",
+  "album": "Thriller",
+  "duration": 293.802,
+  "old": "word",
+  "new": "word",
+  "query": "Billie Jean Michael Jackson"
+ },
+ {
+  "title": "Smells Like Teen Spirit",
+  "artist": "Nirvana",
+  "album": "Nevermind",
+  "duration": 301.096,
+  "old": "word",
+  "new": "word",
+  "query": "Smells Like Teen Spirit Nirvana"
+ },
+ {
+  "title": "Rolling in the Deep",
+  "artist": "Adele",
+  "album": "21",
+  "duration": 228.093,
+  "old": "word",
+  "new": "word",
+  "query": "Rolling in the Deep Adele"
+ },
+ {
+  "title": "bad guy",
+  "artist": "Billie Eilish",
+  "album": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+  "duration": 194.088,
+  "old": "word",
+  "new": "word",
+  "query": "Bad Guy Billie Eilish"
+ },
+ {
+  "title": "As It Was",
+  "artist": "Harry Styles",
+  "album": "Harry's House",
+  "duration": 167.303,
+  "old": "word",
+  "new": "word",
+  "query": "As It Was Harry Styles"
+ },
+ {
+  "title": "Levitating",
+  "artist": "Dua Lipa",
+  "album": "Future Nostalgia",
+  "duration": 203.808,
+  "old": "word",
+  "new": "word",
+  "query": "Levitating Dua Lipa"
+ },
+ {
+  "title": "STAY",
+  "artist": "The Kid LAROI & Justin Bieber",
+  "album": "STAY - Single",
+  "duration": 141.806,
+  "old": "word",
+  "new": "word",
+  "query": "Stay The Kid LAROI Justin Bieber"
+ },
+ {
+  "title": "SICKO MODE",
+  "artist": "Travis Scott",
+  "album": "ASTROWORLD",
+  "duration": 312.82,
+  "old": "word",
+  "new": "word",
+  "query": "Sicko Mode Travis Scott"
+ },
+ {
+  "title": "Lose Yourself",
+  "artist": "Eminem",
+  "album": "8 Mile (Music from and Inspired By the Motion Picture)",
+  "duration": 321.96,
+  "old": "line",
+  "new": "line",
+  "query": "Lose Yourself Eminem"
+ },
+ {
+  "title": "HUMBLE.",
+  "artist": "Kendrick Lamar",
+  "album": "DAMN.",
+  "duration": 177.0,
+  "old": "line",
+  "new": "word",
+  "query": "HUMBLE. Kendrick Lamar"
+ },
+ {
+  "title": "Empire State of Mind",
+  "artist": "Glee Cast",
+  "album": "Glee: The Music, The Complete Season Two",
+  "duration": 277.813,
+  "old": "word",
+  "new": "word",
+  "query": "Empire State of Mind Jay-Z Alicia Keys"
+ },
+ {
+  "title": "Sunflower (Remix)",
+  "artist": "Post Malone, Swae Lee, Nicky Jam & Prince Royce",
+  "album": "Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture) [Deluxe Edition]",
+  "duration": 210.008,
+  "old": "line",
+  "new": "word",
+  "query": "Sunflower Post Malone Swae Lee"
+ },
+ {
+  "title": "Old Town Road",
+  "artist": "Lil Nas X",
+  "album": "7",
+  "duration": 113.0,
+  "old": "word",
+  "new": "word",
+  "query": "Old Town Road Lil Nas X"
+ },
+ {
+  "title": "Uptown Funk (feat. Bruno Mars)",
+  "artist": "Mark Ronson",
+  "album": "Uptown Special",
+  "duration": 269.658,
+  "old": "line",
+  "new": "line",
+  "query": "Uptown Funk Mark Ronson Bruno Mars"
+ },
+ {
+  "title": "Dreams",
+  "artist": "Fleetwood Mac",
+  "album": "Greatest Hits",
+  "duration": 254.453,
+  "old": "line",
+  "new": "line",
+  "query": "Dreams Fleetwood Mac"
+ },
+ {
+  "title": "Here Comes the Sun",
+  "artist": "The Beatles",
+  "album": "Abbey Road (Remastered)",
+  "duration": 185.733,
+  "old": "word",
+  "new": "word",
+  "query": "Here Comes the Sun The Beatles"
+ },
+ {
+  "title": "Wish You Were Here",
+  "artist": "Pink Floyd",
+  "album": "Wish You Were Here",
+  "duration": 338.467,
+  "old": "word",
+  "new": "word",
+  "query": "Wish You Were Here Pink Floyd"
+ },
+ {
+  "title": "Stairway to Heaven",
+  "artist": "Led Zeppelin",
+  "album": "Led Zeppelin IV (Remastered)",
+  "duration": 482.83,
+  "old": "line",
+  "new": "line",
+  "query": "Stairway to Heaven Led Zeppelin"
+ },
+ {
+  "title": "Africa",
+  "artist": "Toto",
+  "album": "Toto IV",
+  "duration": 295.283,
+  "old": "word",
+  "new": "word",
+  "query": "Africa Toto"
+ },
+ {
+  "title": "Take On Me",
+  "artist": "a-ha",
+  "album": "Hunting High and Low (Deluxe Edition)",
+  "duration": 228.52,
+  "old": "line",
+  "new": "word",
+  "query": "Take On Me a-ha"
+ },
+ {
+  "title": "Mr. Brightside",
+  "artist": "The Killers",
+  "album": "Direct Hits",
+  "duration": 223.973,
+  "old": "word",
+  "new": "word",
+  "query": "Mr. Brightside The Killers"
+ },
+ {
+  "title": "Creep",
+  "artist": "TLC",
+  "album": "CrazySexyCool",
+  "duration": 268.533,
+  "old": "word",
+  "new": "word",
+  "query": "Creep Radiohead"
+ },
+ {
+  "title": "Wonderwall",
+  "artist": "Oasis",
+  "album": "(What's the Story) Morning Glory?",
+  "duration": 258.907,
+  "old": "word",
+  "new": "word",
+  "query": "Wonderwall Oasis"
+ },
+ {
+  "title": "Yellow",
+  "artist": "Coldplay",
+  "album": "Parachutes",
+  "duration": 269.208,
+  "old": "line",
+  "new": "word",
+  "query": "Yellow Coldplay"
+ },
+ {
+  "title": "Do I Wanna Know?",
+  "artist": "Arctic Monkeys",
+  "album": "AM",
+  "duration": 272.394,
+  "old": "word",
+  "new": "word",
+  "query": "Do I Wanna Know Arctic Monkeys"
+ },
+ {
+  "title": "The Less I Know The Better",
+  "artist": "Mau P",
+  "album": "The Less I Know The Better - Single",
+  "duration": 176.114,
+  "old": "word",
+  "new": "word",
+  "query": "The Less I Know the Better Tame Impala"
+ },
+ {
+  "title": "Heat Waves",
+  "artist": "Glass Animals",
+  "album": "Dreamland",
+  "duration": 238.805,
+  "old": "word",
+  "new": "word",
+  "query": "Heat Waves Glass Animals"
+ },
+ {
+  "title": "drivers license",
+  "artist": "Olivia Rodrigo",
+  "album": "SOUR",
+  "duration": 242.014,
+  "old": "line",
+  "new": "word",
+  "query": "drivers license Olivia Rodrigo"
+ },
+ {
+  "title": "Anti-Hero",
+  "artist": "Taylor Swift",
+  "album": "Midnights",
+  "duration": 200.69,
+  "old": "word",
+  "new": "word",
+  "query": "Anti-Hero Taylor Swift"
+ },
+ {
+  "title": "Cruel Summer",
+  "artist": "Taylor Swift",
+  "album": "Lover",
+  "duration": 178.426,
+  "old": "line",
+  "new": "line",
+  "query": "Cruel Summer Taylor Swift"
+ },
+ {
+  "title": "Flowers",
+  "artist": "Miley Cyrus",
+  "album": "Endless Summer Vacation",
+  "duration": 200.6,
+  "old": "word",
+  "new": "word",
+  "query": "Flowers Miley Cyrus"
+ },
+ {
+  "title": "Espresso",
+  "artist": "Sabrina Carpenter",
+  "album": "Short n' Sweet",
+  "duration": 175.459,
+  "old": "word",
+  "new": "word",
+  "query": "Espresso Sabrina Carpenter"
+ },
+ {
+  "title": "BIRDS OF A FEATHER",
+  "artist": "Billie Eilish",
+  "album": "HIT ME HARD AND SOFT",
+  "duration": 210.373,
+  "old": "word",
+  "new": "word",
+  "query": "Birds of a Feather Billie Eilish"
+ },
+ {
+  "title": "Die With A Smile",
+  "artist": "Lady Gaga & Bruno Mars",
+  "album": "Die With A Smile - Single",
+  "duration": 251.668,
+  "old": "word",
+  "new": "word",
+  "query": "Die With A Smile Lady Gaga Bruno Mars"
+ },
+ {
+  "title": "Despacito",
+  "artist": "Luis Fonsi & Daddy Yankee",
+  "album": "VIDA",
+  "duration": 229.387,
+  "old": "word",
+  "new": "word",
+  "query": "Despacito Luis Fonsi"
+ },
+ {
+  "title": "Tití Me Preguntó",
+  "artist": "Rockabye Baby!",
+  "album": "Lullaby Renditions of Bad Bunny",
+  "duration": 189.547,
+  "old": "none",
+  "new": "none",
+  "query": "Tití Me Preguntó Bad Bunny"
+ },
+ {
+  "title": "Shakira: Bzrp Music Sessions, Vol. 53",
+  "artist": "Bizarrap & Shakira",
+  "album": "Las Mujeres Ya No Lloran",
+  "duration": 217.133,
+  "old": "word",
+  "new": "word",
+  "query": "Bzrp Music Sessions Vol. 53 Shakira"
+ },
+ {
+  "title": "La Bamba",
+  "artist": "Ritchie Valens",
+  "album": "The Best of Ritchie Valens",
+  "duration": 129.227,
+  "old": "word",
+  "new": "word",
+  "query": "La Bamba Ritchie Valens"
+ },
+ {
+  "title": "Dynamite",
+  "artist": "BTS",
+  "album": "BE",
+  "duration": 199.054,
+  "old": "word",
+  "new": "word",
+  "query": "Dynamite BTS"
+ },
+ {
+  "title": "LIKE THAT",
+  "artist": "BABYMONSTER",
+  "album": "BABYMONS7ER - EP",
+  "duration": 168.359,
+  "old": "line",
+  "new": "line",
+  "query": "How You Like That BLACKPINK"
+ },
+ {
+  "title": "Gangnam Style",
+  "artist": "PSY",
+  "album": "Gangnam Style - Single",
+  "duration": 219.493,
+  "old": "word",
+  "new": "word",
+  "query": "Gangnam Style PSY"
+ },
+ {
+  "title": "Idol",
+  "artist": "YOASOBI",
+  "album": "Idol - Single",
+  "duration": 213.234,
+  "old": "word",
+  "new": "word",
+  "query": "Idol YOASOBI"
+ },
+ {
+  "title": "Lemon",
+  "artist": "Kenshi Yonezu",
+  "album": "Lemon - Single",
+  "duration": 256.116,
+  "old": "word",
+  "new": "word",
+  "query": "Lemon Kenshi Yonezu"
+ },
+ {
+  "title": "Kesariya",
+  "artist": "Pritam, Arijit Singh & Amitabh Bhattacharya",
+  "album": "Brahmastra (Original Motion Picture Soundtrack)",
+  "duration": 268.165,
+  "old": "word",
+  "new": "word",
+  "query": "Kesariya Arijit Singh"
+ },
+ {
+  "title": "Tum Hi Ho",
+  "artist": "Mithoon & Arijit Singh",
+  "album": "Aashiqui 2 (Original Motion Picture Soundtrack)",
+  "duration": 261.974,
+  "old": "line",
+  "new": "line",
+  "query": "Tum Hi Ho Arijit Singh"
+ },
+ {
+  "title": "Chaiyya Chaiyya",
+  "artist": "Sukhwinder Singh & Sapna Awasthi",
+  "album": "Dil Se (Original Motion Picture Soundtrack)",
+  "duration": 406.849,
+  "old": "word",
+  "new": "word",
+  "query": "Chaiyya Chaiyya Sukhwinder Singh"
+ },
+ {
+  "title": "Kal Ho Naa Ho",
+  "artist": "Sonu Nigam",
+  "album": "Kal Ona Do",
+  "duration": 323.24,
+  "old": "word",
+  "new": "word",
+  "query": "Kal Ho Naa Ho Sonu Nigam"
+ },
+ {
+  "title": "Insane",
+  "artist": "AP Dhillon, Shinda Kahlon, Gurinder Gill & Gminxr",
+  "album": "Insane - Single",
+  "duration": 206.061,
+  "old": "word",
+  "new": "word",
+  "query": "Brown Munde AP Dhillon"
+ },
+ {
+  "title": "Toxic",
+  "artist": "AP Dhillon & Intense",
+  "album": "Toxic - Single",
+  "duration": 184.103,
+  "old": "word",
+  "new": "word",
+  "query": "Excuses AP Dhillon"
+ },
+ {
+  "title": "Pasoori",
+  "artist": "Shae Gill & Ali Sethi",
+  "album": "Pasoori - Single",
+  "duration": 224.147,
+  "old": "word",
+  "new": "word",
+  "query": "Pasoori Ali Sethi Shae Gill"
+ },
+ {
+  "title": "Apna Bana Le",
+  "artist": "Sachin-Jigar & Arijit Singh",
+  "album": "Bhediya (Original Motion Picture Soundtrack)",
+  "duration": 261.702,
+  "old": "line",
+  "new": "line",
+  "query": "Apna Bana Le Arijit Singh"
+ },
+ {
+  "title": "Jhoome Jo Pathaan",
+  "artist": "Vishal & Shekhar, Arijit Singh, Sukriti Kakar, Vishal Dadlani & Shekhar Ravjiani",
+  "album": "Pathaan (Original Motion Picture Soundtrack)",
+  "duration": 208.164,
+  "old": "line",
+  "new": "line",
+  "query": "Jhoome Jo Pathaan Arijit Singh"
+ },
+ {
+  "title": "Tujhe Dekha To",
+  "artist": "Lata Mangeshkar & Kumar Sanu",
+  "album": "Dilwale Dulhania Le Jayenge (Original Motion Picture Soundtrack) [Dialogues Version]",
+  "duration": 303.96,
+  "old": "word",
+  "new": "word",
+  "query": "Tujhe Dekha To Kumar Sanu Lata Mangeshkar"
+ },
+ {
+  "title": "Calm Down",
+  "artist": "Rema & Selena Gomez",
+  "album": "Calm Down - Single",
+  "duration": 239.318,
+  "old": "line",
+  "new": "word",
+  "query": "Calm Down Rema Selena Gomez"
+ },
+ {
+  "title": "ESSENCE",
+  "artist": "Justin Bieber, Wizkid & Tems",
+  "album": "SWAG LIVE FROM COACHELLA (Weekend I)",
+  "duration": 252.053,
+  "old": "word",
+  "new": "word",
+  "query": "Essence Wizkid Tems"
+ },
+ {
+  "title": "Waka Waka (Esto Es Africa) [K-Mix]",
+  "artist": "Shakira",
+  "album": "Sale el Sol",
+  "duration": 184.12,
+  "old": "word",
+  "new": "none",
+  "query": "Waka Waka Shakira"
+ },
+ {
+  "title": "Clair De Lune",
+  "artist": "Johann Debussy",
+  "album": "Clair De Lune - Single",
+  "duration": 275.316,
+  "old": "line",
+  "new": "line",
+  "query": "Clair de Lune Debussy"
+ },
+ {
+  "title": "Time",
+  "artist": "Hans Zimmer",
+  "album": "Inception (Music from the Motion Picture)",
+  "duration": 275.556,
+  "old": "line",
+  "new": "line",
+  "query": "Time Hans Zimmer"
+ },
+ {
+  "title": "Experience",
+  "artist": "I Virtuosi Italiani & Daniel Hope",
+  "album": "In a Time Lapse",
+  "duration": 315.437,
+  "old": "line",
+  "new": "line",
+  "query": "Experience Ludovico Einaudi"
+ },
+ {
+  "title": "Sober",
+  "artist": "Childish Gambino",
+  "album": "Kauai",
+  "duration": 252.027,
+  "old": "word",
+  "new": "word",
+  "query": "Redbone Childish Gambino"
+ },
+ {
+  "title": "Ocean",
+  "artist": "KAROL G",
+  "album": "OCEAN",
+  "duration": 153.854,
+  "old": "word",
+  "new": "word",
+  "query": "Pink + White Frank Ocean"
+ },
+ {
+  "title": "Motion Sickness",
+  "artist": "Phoebe Bridgers",
+  "album": "Stranger in the Alps",
+  "duration": 229.76,
+  "old": "word",
+  "new": "word",
+  "query": "Motion Sickness Phoebe Bridgers"
+ },
+ {
+  "title": "Skinny Love",
+  "artist": "Bon Iver",
+  "album": "For Emma, Forever Ago",
+  "duration": 238.52,
+  "old": "line",
+  "new": "line",
+  "query": "Skinny Love Bon Iver"
+ },
+ {
+  "title": "Holocene",
+  "artist": "Vitamin String Quartet",
+  "album": "Vitamin String Quartet Performs Bon Iver",
+  "duration": 333.573,
+  "old": "line",
+  "new": "line",
+  "query": "Holocene Bon Iver"
+ },
+ {
+  "title": "Space Song",
+  "artist": "Beach House",
+  "album": "Depression Cherry",
+  "duration": 320.467,
+  "old": "word",
+  "new": "word",
+  "query": "Space Song Beach House"
+ },
+ {
+  "title": "505",
+  "artist": "Arctic Monkeys",
+  "album": "Favourite Worst Nightmare",
+  "duration": 253.587,
+  "old": "word",
+  "new": "word",
+  "query": "505 Arctic Monkeys"
+ },
+ {
+  "title": "Sweater Weather",
+  "artist": "The Neighbourhood",
+  "album": "I Love You.",
+  "duration": 240.4,
+  "old": "word",
+  "new": "word",
+  "query": "Sweater Weather The Neighbourhood"
+ },
+ {
+  "title": "Riptide",
+  "artist": "Vance Joy",
+  "album": "Dream Your Life Away (Special Edition)",
+  "duration": 202.019,
+  "old": "line",
+  "new": "word",
+  "query": "Riptide Vance Joy"
+ },
+ {
+  "title": "Ho Hey",
+  "artist": "The Lumineers",
+  "album": "Ho Hey - Single",
+  "duration": 163.133,
+  "old": "line",
+  "new": "line",
+  "query": "Ho Hey The Lumineers"
+ },
+ {
+  "title": "Take Me to Church",
+  "artist": "Hozier",
+  "album": "Hozier (Expanded Edition)",
+  "duration": 241.688,
+  "old": "word",
+  "new": "word",
+  "query": "Take Me to Church Hozier"
+ },
+ {
+  "title": "Someone Like You",
+  "artist": "Adele",
+  "album": "21",
+  "duration": 285.24,
+  "old": "line",
+  "new": "word",
+  "query": "Someone Like You Adele"
+ },
+ {
+  "title": "Hallelujah",
+  "artist": "Jeff Buckley",
+  "album": "Grace",
+  "duration": 413.827,
+  "old": "line",
+  "new": "line",
+  "query": "Hallelujah Jeff Buckley"
+ },
+ {
+  "title": "Fast Car",
+  "artist": "Tracy Chapman",
+  "album": "Tracy Chapman",
+  "duration": 296.8,
+  "old": "line",
+  "new": "line",
+  "query": "Fast Car Tracy Chapman"
+ },
+ {
+  "title": "Under Pressure",
+  "artist": "Queen & David Bowie",
+  "album": "Legacy (The Very Best of David Bowie) [Deluxe Edition]",
+  "duration": 244.747,
+  "old": "word",
+  "new": "word",
+  "query": "Under Pressure Queen David Bowie"
+ },
+ {
+  "title": "Don't Stop Believin'",
+  "artist": "Journey",
+  "album": "The Essential Journey",
+  "duration": 248.907,
+  "old": "word",
+  "new": "word",
+  "query": "Don't Stop Believin' Journey"
+ },
+ {
+  "title": "Sweet Child O' Mine",
+  "artist": "Guns N' Roses",
+  "album": "Appetite for Destruction",
+  "duration": 356.067,
+  "old": "word",
+  "new": "word",
+  "query": "Sweet Child O' Mine Guns N' Roses"
+ }
+]

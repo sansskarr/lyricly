@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>Lyricly</string>
+    <key>CFBundleExecutable</key>
+    <string>Lyricly</string>
+    <key>CFBundleIdentifier</key>
+    <string>xyz.lyricly.app</string>
+    <key>CFBundleIconFile</key>
+    <string>Lyricly.icns</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.entertainment</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2026 Lyricly. All rights reserved.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Lyricly reads the song playing in Spotify or Apple Music to perform its lyrics. It only plays, pauses or skips when you press those buttons in Lyricly, and it never reads your library.</string>
+</dict>
+</plist>

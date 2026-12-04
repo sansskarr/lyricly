@@ -1,0 +1,8136 @@
+[
+  {
+    "id": "literal-affection",
+    "line": "I notice the heart",
+    "expected": [
+      "affection"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-affection",
+    "line": "दिल यही है",
+    "expected": [
+      "affection"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-flight",
+    "line": "I notice the fly",
+    "expected": [
+      "flight"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-flight",
+    "line": "उड़ यही है",
+    "expected": [
+      "flight"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-journey",
+    "line": "I notice the road",
+    "expected": [
+      "journey"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-journey",
+    "line": "सफर यही है",
+    "expected": [
+      "journey"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-time",
+    "line": "I notice the time",
+    "expected": [
+      "time"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-time",
+    "line": "वक़्त यही है",
+    "expected": [
+      "time"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-rain",
+    "line": "I notice the rain",
+    "expected": [
+      "rain"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-rain",
+    "line": "बारिश यही है",
+    "expected": [
+      "rain"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ocean",
+    "line": "I notice the ocean",
+    "expected": [
+      "ocean"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ocean",
+    "line": "पानी यही है",
+    "expected": [
+      "ocean"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-night",
+    "line": "I notice the moon",
+    "expected": [
+      "night"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-night",
+    "line": "चाँद यही है",
+    "expected": [
+      "night"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-light",
+    "line": "I notice the light",
+    "expected": [
+      "light"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-light",
+    "line": "उजाला यही है",
+    "expected": [
+      "light"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-flame",
+    "line": "I notice the fire",
+    "expected": [
+      "flame"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-flame",
+    "line": "आग यही है",
+    "expected": [
+      "flame"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-bloom",
+    "line": "I notice the flower",
+    "expected": [
+      "bloom"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-bloom",
+    "line": "फूल यही है",
+    "expected": [
+      "bloom"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-connection",
+    "line": "I notice the phone",
+    "expected": [
+      "connection"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-connection",
+    "line": "कॉल यही है",
+    "expected": [
+      "connection"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-home",
+    "line": "I notice the home",
+    "expected": [
+      "home"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-home",
+    "line": "घर यही है",
+    "expected": [
+      "home"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-eye",
+    "line": "I notice the eyes",
+    "expected": [
+      "eye"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-eye",
+    "line": "नज़र यही है",
+    "expected": [
+      "eye"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-music",
+    "line": "I notice the music",
+    "expected": [
+      "music"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-music",
+    "line": "गाना यही है",
+    "expected": [
+      "music"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fracture",
+    "line": "I notice the broken",
+    "expected": [
+      "fracture"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fracture",
+    "line": "टूट यही है",
+    "expected": [
+      "fracture"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-memory",
+    "line": "I notice the memory",
+    "expected": [
+      "memory"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-memory",
+    "line": "याद यही है",
+    "expected": [
+      "memory"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-together",
+    "line": "I notice the together",
+    "expected": [
+      "together"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-together",
+    "line": "साथ यही है",
+    "expected": [
+      "together"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-distance",
+    "line": "I notice the distance",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-distance",
+    "line": "दूरी यही है",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-freedom",
+    "line": "I notice the free",
+    "expected": [
+      "freedom"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-freedom",
+    "line": "आज़ाद यही है",
+    "expected": [
+      "freedom"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-hope",
+    "line": "I notice the hope",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-hope",
+    "line": "उम्मीद यही है",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-tension",
+    "line": "I notice the fear",
+    "expected": [
+      "tension"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-tension",
+    "line": "डर यही है",
+    "expected": [
+      "tension"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-silence",
+    "line": "I notice the silence",
+    "expected": [
+      "silence"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-silence",
+    "line": "ख़ामोश यही है",
+    "expected": [
+      "silence"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-city",
+    "line": "I notice the city",
+    "expected": [
+      "city"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-city",
+    "line": "शहर यही है",
+    "expected": [
+      "city"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-mountain",
+    "line": "I notice the mountain",
+    "expected": [
+      "mountain"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-mountain",
+    "line": "पहाड़ यही है",
+    "expected": [
+      "mountain"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-forest",
+    "line": "I notice the forest",
+    "expected": [
+      "forest"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-forest",
+    "line": "जंगल यही है",
+    "expected": [
+      "forest"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-earth",
+    "line": "I notice the world",
+    "expected": [
+      "earth"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-earth",
+    "line": "धरती यही है",
+    "expected": [
+      "earth"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-stars",
+    "line": "I notice the star",
+    "expected": [
+      "stars"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-stars",
+    "line": "सितारा यही है",
+    "expected": [
+      "stars"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-snow",
+    "line": "I notice the snow",
+    "expected": [
+      "snow"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-snow",
+    "line": "बर्फ यही है",
+    "expected": [
+      "snow"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-wind",
+    "line": "I notice the wind",
+    "expected": [
+      "wind"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-wind",
+    "line": "हवा यही है",
+    "expected": [
+      "wind"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lightning",
+    "line": "I notice the lightning",
+    "expected": [
+      "lightning"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lightning",
+    "line": "बिजली यही है",
+    "expected": [
+      "lightning"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-butterfly",
+    "line": "I notice the butterfly",
+    "expected": [
+      "butterfly"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-butterfly",
+    "line": "तितली यही है",
+    "expected": [
+      "butterfly"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-feather",
+    "line": "I notice the feather",
+    "expected": [
+      "feather"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-feather",
+    "line": "पंख यही है",
+    "expected": [
+      "feather"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-hand",
+    "line": "I notice the hand",
+    "expected": [
+      "hand"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-hand",
+    "line": "हाथ यही है",
+    "expected": [
+      "hand"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-smile",
+    "line": "I notice the smile",
+    "expected": [
+      "smile"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-smile",
+    "line": "खुशी यही है",
+    "expected": [
+      "smile"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-voice",
+    "line": "I notice the voice",
+    "expected": [
+      "voice"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-voice",
+    "line": "बोल यही है",
+    "expected": [
+      "voice"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-sleep",
+    "line": "I notice the sleep",
+    "expected": [
+      "sleep"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-sleep",
+    "line": "नींद यही है",
+    "expected": [
+      "sleep"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-crown",
+    "line": "I notice the king",
+    "expected": [
+      "crown"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-crown",
+    "line": "राजा यही है",
+    "expected": [
+      "crown"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-diamond",
+    "line": "I notice the diamond",
+    "expected": [
+      "diamond"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-diamond",
+    "line": "हीरा यही है",
+    "expected": [
+      "diamond"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-money",
+    "line": "I notice the money",
+    "expected": [
+      "money"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-money",
+    "line": "पैसा यही है",
+    "expected": [
+      "money"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-key",
+    "line": "I notice the key",
+    "expected": [
+      "key"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-key",
+    "line": "चाबी यही है",
+    "expected": [
+      "key"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-door",
+    "line": "I notice the door",
+    "expected": [
+      "door"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-door",
+    "line": "दरवाजा यही है",
+    "expected": [
+      "door"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-chain",
+    "line": "I notice the chain",
+    "expected": [
+      "chain"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-chain",
+    "line": "जंजीर यही है",
+    "expected": [
+      "chain"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-compass",
+    "line": "I notice the wander",
+    "expected": [
+      "compass"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-compass",
+    "line": "खोज यही है",
+    "expected": [
+      "compass"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-plane",
+    "line": "I notice the plane",
+    "expected": [
+      "plane"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-plane",
+    "line": "हवाई यही है",
+    "expected": [
+      "plane"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-boat",
+    "line": "I notice the boat",
+    "expected": [
+      "boat"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-boat",
+    "line": "नाव यही है",
+    "expected": [
+      "boat"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-car",
+    "line": "I notice the car",
+    "expected": [
+      "car"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-car",
+    "line": "गाड़ी यही है",
+    "expected": [
+      "car"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-train",
+    "line": "I notice the train",
+    "expected": [
+      "train"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-train",
+    "line": "रेल यही है",
+    "expected": [
+      "train"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-camera",
+    "line": "I notice the camera",
+    "expected": [
+      "camera"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-camera",
+    "line": "तस्वीर यही है",
+    "expected": [
+      "camera"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-book",
+    "line": "I notice the book",
+    "expected": [
+      "book"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-book",
+    "line": "किताब यही है",
+    "expected": [
+      "book"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-letter",
+    "line": "I notice the letter",
+    "expected": [
+      "letter"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-letter",
+    "line": "लिखना यही है",
+    "expected": [
+      "letter"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-drink",
+    "line": "I notice the drink",
+    "expected": [
+      "drink"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-drink",
+    "line": "शराब यही है",
+    "expected": [
+      "drink"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-celebration",
+    "line": "I notice the party",
+    "expected": [
+      "celebration"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-celebration",
+    "line": "जश्न यही है",
+    "expected": [
+      "celebration"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-mirror",
+    "line": "I notice the mirror",
+    "expected": [
+      "mirror"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-mirror",
+    "line": "आईना यही है",
+    "expected": [
+      "mirror"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-infinity",
+    "line": "I notice the forever",
+    "expected": [
+      "infinity"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-infinity",
+    "line": "हमेशा यही है",
+    "expected": [
+      "infinity"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-tears",
+    "line": "I notice the tears",
+    "expected": [
+      "tears"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-tears",
+    "line": "आँसू यही है",
+    "expected": [
+      "tears"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-dream",
+    "line": "I notice the dream",
+    "expected": [
+      "dream"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-dream",
+    "line": "सपना यही है",
+    "expected": [
+      "dream"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-dance",
+    "line": "I notice the dance",
+    "expected": [
+      "dance"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-dance",
+    "line": "नाच यही है",
+    "expected": [
+      "dance"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-storm",
+    "line": "I notice the storm",
+    "expected": [
+      "storm"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-storm",
+    "line": "तूफ़ान यही है",
+    "expected": [
+      "storm"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-river",
+    "line": "I notice the river",
+    "expected": [
+      "river"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-river",
+    "line": "नदी यही है",
+    "expected": [
+      "river"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-smoke",
+    "line": "I notice the smoke",
+    "expected": [
+      "smoke"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-smoke",
+    "line": "धुआँ यही है",
+    "expected": [
+      "smoke"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-shadow",
+    "line": "I notice the shadow",
+    "expected": [
+      "shadow"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-shadow",
+    "line": "परछाई यही है",
+    "expected": [
+      "shadow"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fall",
+    "line": "I notice the fall",
+    "expected": [
+      "fall"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fall",
+    "line": "गिरना यही है",
+    "expected": [
+      "fall"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-touch",
+    "line": "I notice the touch",
+    "expected": [
+      "touch"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-touch",
+    "line": "छू यही है",
+    "expected": [
+      "touch"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-window",
+    "line": "I notice the window",
+    "expected": [
+      "window"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-window",
+    "line": "खिड़की यही है",
+    "expected": [
+      "window"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-longing",
+    "line": "I notice the longing",
+    "expected": [
+      "longing"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-longing",
+    "line": "तड़प यही है",
+    "expected": [
+      "longing"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-devotion",
+    "line": "I notice the devotion",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-devotion",
+    "line": "वफ़ा यही है",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-trust",
+    "line": "I notice the trust",
+    "expected": [
+      "trust"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-trust",
+    "line": "भरोसा यही है",
+    "expected": [
+      "trust"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-betrayal",
+    "line": "I notice the betrayal",
+    "expected": [
+      "betrayal"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-betrayal",
+    "line": "धोखा यही है",
+    "expected": [
+      "betrayal"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-healing",
+    "line": "I notice the heal",
+    "expected": [
+      "healing"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-healing",
+    "line": "मरहम यही है",
+    "expected": [
+      "healing"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-courage",
+    "line": "I notice the courage",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-courage",
+    "line": "हिम्मत यही है",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-surrender",
+    "line": "I notice the surrender",
+    "expected": [
+      "surrender"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-surrender",
+    "line": "समर्पण यही है",
+    "expected": [
+      "surrender"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-desire",
+    "line": "I notice the desire",
+    "expected": [
+      "desire"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-desire",
+    "line": "चाहत यही है",
+    "expected": [
+      "desire"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-regret",
+    "line": "I notice the regret",
+    "expected": [
+      "regret"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-regret",
+    "line": "पछतावा यही है",
+    "expected": [
+      "regret"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-patience",
+    "line": "I notice the patience",
+    "expected": [
+      "patience"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-patience",
+    "line": "इंतज़ार यही है",
+    "expected": [
+      "patience"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-promise",
+    "line": "I notice the promise",
+    "expected": [
+      "promise"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-promise",
+    "line": "वादा यही है",
+    "expected": [
+      "promise"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-gratitude",
+    "line": "I notice the gratitude",
+    "expected": [
+      "gratitude"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-gratitude",
+    "line": "शुक्रिया यही है",
+    "expected": [
+      "gratitude"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-anger",
+    "line": "I notice the anger",
+    "expected": [
+      "anger"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-anger",
+    "line": "गुस्सा यही है",
+    "expected": [
+      "anger"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-sadness",
+    "line": "I notice the sad",
+    "expected": [
+      "sadness"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-sadness",
+    "line": "उदास यही है",
+    "expected": [
+      "sadness"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-confusion",
+    "line": "I notice the confusion",
+    "expected": [
+      "confusion"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-confusion",
+    "line": "उलझन यही है",
+    "expected": [
+      "confusion"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-discovery",
+    "line": "I notice the discover",
+    "expected": [
+      "discovery"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-discovery",
+    "line": "खोजें यही है",
+    "expected": [
+      "discovery"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-sunrise",
+    "line": "I notice the sunrise",
+    "expected": [
+      "sunrise"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-sunrise",
+    "line": "सवेरा यही है",
+    "expected": [
+      "sunrise"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-sunset",
+    "line": "I notice the sunset",
+    "expected": [
+      "sunset"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-sunset",
+    "line": "संध्या यही है",
+    "expected": [
+      "sunset"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-desert",
+    "line": "I notice the desert",
+    "expected": [
+      "desert"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-desert",
+    "line": "रेगिस्तान यही है",
+    "expected": [
+      "desert"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-island",
+    "line": "I notice the island",
+    "expected": [
+      "island"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-island",
+    "line": "द्वीप यही है",
+    "expected": [
+      "island"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-garden",
+    "line": "I notice the garden",
+    "expected": [
+      "garden"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-garden",
+    "line": "बगीचा यही है",
+    "expected": [
+      "garden"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-seed",
+    "line": "I notice the seed",
+    "expected": [
+      "seed"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-seed",
+    "line": "बीज यही है",
+    "expected": [
+      "seed"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-roots",
+    "line": "I notice the root",
+    "expected": [
+      "roots"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-roots",
+    "line": "जड़ यही है",
+    "expected": [
+      "roots"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-rainbow",
+    "line": "I notice the rainbow",
+    "expected": [
+      "rainbow"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-rainbow",
+    "line": "इंद्रधनुष यही है",
+    "expected": [
+      "rainbow"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-eclipse",
+    "line": "I notice the eclipse",
+    "expected": [
+      "eclipse"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-eclipse",
+    "line": "ग्रहण यही है",
+    "expected": [
+      "eclipse"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-comet",
+    "line": "I notice the comet",
+    "expected": [
+      "comet"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-comet",
+    "line": "धूमकेतु यही है",
+    "expected": [
+      "comet"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cloud",
+    "line": "I notice the cloud",
+    "expected": [
+      "cloud"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cloud",
+    "line": "बादल यही है",
+    "expected": [
+      "cloud"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-horizon",
+    "line": "I notice the horizon",
+    "expected": [
+      "horizon"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-horizon",
+    "line": "क्षितिज यही है",
+    "expected": [
+      "horizon"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-stone",
+    "line": "I notice the stone",
+    "expected": [
+      "stone"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-stone",
+    "line": "पत्थर यही है",
+    "expected": [
+      "stone"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-pearl",
+    "line": "I notice the pearl",
+    "expected": [
+      "pearl"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-pearl",
+    "line": "मोती यही है",
+    "expected": [
+      "pearl"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fruit",
+    "line": "I notice the fruit",
+    "expected": [
+      "fruit"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fruit",
+    "line": "फल यही है",
+    "expected": [
+      "fruit"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-wolf",
+    "line": "I notice the wolf",
+    "expected": [
+      "wolf"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-wolf",
+    "line": "भेड़िया यही है",
+    "expected": [
+      "wolf"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-bridge",
+    "line": "I notice the bridge",
+    "expected": [
+      "bridge"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-bridge",
+    "line": "पुल यही है",
+    "expected": [
+      "bridge"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-stairs",
+    "line": "I notice the stairs",
+    "expected": [
+      "stairs"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-stairs",
+    "line": "सीढ़ियाँ यही है",
+    "expected": [
+      "stairs"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ladder",
+    "line": "I notice the ladder",
+    "expected": [
+      "ladder"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ladder",
+    "line": "निसैनी यही है",
+    "expected": [
+      "ladder"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cage",
+    "line": "I notice the cage",
+    "expected": [
+      "cage"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cage",
+    "line": "पिंजरा यही है",
+    "expected": [
+      "cage"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-anchor",
+    "line": "I notice the anchor",
+    "expected": [
+      "anchor"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-anchor",
+    "line": "लंगर यही है",
+    "expected": [
+      "anchor"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-rope",
+    "line": "I notice the rope",
+    "expected": [
+      "rope"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-rope",
+    "line": "रस्सी यही है",
+    "expected": [
+      "rope"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-thread",
+    "line": "I notice the thread",
+    "expected": [
+      "thread"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-thread",
+    "line": "धागा यही है",
+    "expected": [
+      "thread"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-needle",
+    "line": "I notice the needle",
+    "expected": [
+      "needle"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-needle",
+    "line": "सुई यही है",
+    "expected": [
+      "needle"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-mask",
+    "line": "I notice the mask",
+    "expected": [
+      "mask"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-mask",
+    "line": "मुखौटा यही है",
+    "expected": [
+      "mask"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-candle",
+    "line": "I notice the candle",
+    "expected": [
+      "candle"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-candle",
+    "line": "मोमबत्ती यही है",
+    "expected": [
+      "candle"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lantern",
+    "line": "I notice the lantern",
+    "expected": [
+      "lantern"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lantern",
+    "line": "दीपक यही है",
+    "expected": [
+      "lantern"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-balloon",
+    "line": "I notice the balloon",
+    "expected": [
+      "balloon"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-balloon",
+    "line": "गुब्बारा यही है",
+    "expected": [
+      "balloon"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-umbrella",
+    "line": "I notice the umbrella",
+    "expected": [
+      "umbrella"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-umbrella",
+    "line": "छतरी यही है",
+    "expected": [
+      "umbrella"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-guitar",
+    "line": "I notice the guitar",
+    "expected": [
+      "guitar"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-guitar",
+    "line": "गिटार यही है",
+    "expected": [
+      "guitar"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-vinyl",
+    "line": "I notice the vinyl",
+    "expected": [
+      "vinyl"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-vinyl",
+    "line": "रिकॉर्ड यही है",
+    "expected": [
+      "vinyl"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-hourglass",
+    "line": "I notice the hourglass",
+    "expected": [
+      "hourglass"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-hourglass",
+    "line": "रेतघड़ी यही है",
+    "expected": [
+      "hourglass"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cosmos",
+    "line": "I notice the cosmos",
+    "expected": [
+      "cosmos"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cosmos",
+    "line": "ब्रह्मांड यही है",
+    "expected": [
+      "cosmos"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-nebula",
+    "line": "I notice the nebula",
+    "expected": [
+      "nebula"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-nebula",
+    "line": "निहारिका यही है",
+    "expected": [
+      "nebula"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-constellation",
+    "line": "I notice the constellation",
+    "expected": [
+      "constellation"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-constellation",
+    "line": "नक्षत्र यही है",
+    "expected": [
+      "constellation"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-aurora",
+    "line": "I notice the aurora",
+    "expected": [
+      "aurora"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-aurora",
+    "line": "आभा यही है",
+    "expected": [
+      "aurora"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-stardust",
+    "line": "I notice the stardust",
+    "expected": [
+      "stardust"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-stardust",
+    "line": "ताराधूल यही है",
+    "expected": [
+      "stardust"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-supernova",
+    "line": "I notice the supernova",
+    "expected": [
+      "supernova"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-supernova",
+    "line": "महाविस्फोट यही है",
+    "expected": [
+      "supernova"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-satellite",
+    "line": "I notice the satellite",
+    "expected": [
+      "satellite"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-satellite",
+    "line": "उपग्रह यही है",
+    "expected": [
+      "satellite"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-telescope",
+    "line": "I notice the telescope",
+    "expected": [
+      "telescope"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-telescope",
+    "line": "दूरबीन यही है",
+    "expected": [
+      "telescope"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-solarSystem",
+    "line": "I notice the solarsystem",
+    "expected": [
+      "solarSystem"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-solarSystem",
+    "line": "सौरमंडल यही है",
+    "expected": [
+      "solarSystem"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-crescent",
+    "line": "I notice the crescent",
+    "expected": [
+      "crescent"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-crescent",
+    "line": "अर्धचंद्र यही है",
+    "expected": [
+      "crescent"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-orbit",
+    "line": "I notice the orbit",
+    "expected": [
+      "orbit"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-orbit",
+    "line": "कक्षा यही है",
+    "expected": [
+      "orbit"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-blackHole",
+    "line": "I notice the blackhole",
+    "expected": [
+      "blackHole"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-blackHole",
+    "line": "कृष्णविवर यही है",
+    "expected": [
+      "blackHole"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-gravity",
+    "line": "I notice the gravity",
+    "expected": [
+      "gravity"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-gravity",
+    "line": "गुरुत्व यही है",
+    "expected": [
+      "gravity"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-rocket",
+    "line": "I notice the rocket",
+    "expected": [
+      "rocket"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-rocket",
+    "line": "रॉकेट यही है",
+    "expected": [
+      "rocket"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-asteroid",
+    "line": "I notice the asteroid",
+    "expected": [
+      "asteroid"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-asteroid",
+    "line": "क्षुद्रग्रह यही है",
+    "expected": [
+      "asteroid"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-zodiac",
+    "line": "I notice the zodiac",
+    "expected": [
+      "zodiac"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-zodiac",
+    "line": "राशि यही है",
+    "expected": [
+      "zodiac"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-beach",
+    "line": "I notice the beach",
+    "expected": [
+      "beach"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-beach",
+    "line": "समुद्रतट यही है",
+    "expected": [
+      "beach"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-coast",
+    "line": "I notice the coast",
+    "expected": [
+      "coast"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-coast",
+    "line": "किनारा यही है",
+    "expected": [
+      "coast"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cliff",
+    "line": "I notice the cliff",
+    "expected": [
+      "cliff"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cliff",
+    "line": "चट्टान यही है",
+    "expected": [
+      "cliff"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-valley",
+    "line": "I notice the valley",
+    "expected": [
+      "valley"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-valley",
+    "line": "घाटी यही है",
+    "expected": [
+      "valley"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-canyon",
+    "line": "I notice the canyon",
+    "expected": [
+      "canyon"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-canyon",
+    "line": "खाई यही है",
+    "expected": [
+      "canyon"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cave",
+    "line": "I notice the cave",
+    "expected": [
+      "cave"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cave",
+    "line": "गुफा यही है",
+    "expected": [
+      "cave"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-meadow",
+    "line": "I notice the meadow",
+    "expected": [
+      "meadow"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-meadow",
+    "line": "चरागाह यही है",
+    "expected": [
+      "meadow"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-field",
+    "line": "I notice the field",
+    "expected": [
+      "field"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-field",
+    "line": "खेत यही है",
+    "expected": [
+      "field"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-waterfall",
+    "line": "I notice the waterfall",
+    "expected": [
+      "waterfall"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-waterfall",
+    "line": "झरना यही है",
+    "expected": [
+      "waterfall"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lake",
+    "line": "I notice the lake",
+    "expected": [
+      "lake"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lake",
+    "line": "झील यही है",
+    "expected": [
+      "lake"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-pond",
+    "line": "I notice the pond",
+    "expected": [
+      "pond"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-pond",
+    "line": "तालाब यही है",
+    "expected": [
+      "pond"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-volcano",
+    "line": "I notice the volcano",
+    "expected": [
+      "volcano"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-volcano",
+    "line": "ज्वालामुखी यही है",
+    "expected": [
+      "volcano"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-glacier",
+    "line": "I notice the glacier",
+    "expected": [
+      "glacier"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-glacier",
+    "line": "हिमनद यही है",
+    "expected": [
+      "glacier"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-prairie",
+    "line": "I notice the prairie",
+    "expected": [
+      "prairie"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-prairie",
+    "line": "घासभूमि यही है",
+    "expected": [
+      "prairie"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-oasis",
+    "line": "I notice the oasis",
+    "expected": [
+      "oasis"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-oasis",
+    "line": "नखलिस्तान यही है",
+    "expected": [
+      "oasis"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-marsh",
+    "line": "I notice the marsh",
+    "expected": [
+      "marsh"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-marsh",
+    "line": "दलदल यही है",
+    "expected": [
+      "marsh"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lily",
+    "line": "I notice the lily",
+    "expected": [
+      "lily"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lily",
+    "line": "कुमुदिनी यही है",
+    "expected": [
+      "lily"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lotus",
+    "line": "I notice the lotus",
+    "expected": [
+      "lotus"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lotus",
+    "line": "कमल यही है",
+    "expected": [
+      "lotus"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-daisy",
+    "line": "I notice the daisy",
+    "expected": [
+      "daisy"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-daisy",
+    "line": "डेज़ी यही है",
+    "expected": [
+      "daisy"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-tulip",
+    "line": "I notice the tulip",
+    "expected": [
+      "tulip"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-tulip",
+    "line": "ट्यूलिप यही है",
+    "expected": [
+      "tulip"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-sunflower",
+    "line": "I notice the sunflower",
+    "expected": [
+      "sunflower"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-sunflower",
+    "line": "सूरजमुखी यही है",
+    "expected": [
+      "sunflower"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-orchid",
+    "line": "I notice the orchid",
+    "expected": [
+      "orchid"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-orchid",
+    "line": "ऑर्किड यही है",
+    "expected": [
+      "orchid"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-jasmine",
+    "line": "I notice the jasmine",
+    "expected": [
+      "jasmine"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-jasmine",
+    "line": "चमेली यही है",
+    "expected": [
+      "jasmine"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lavender",
+    "line": "I notice the lavender",
+    "expected": [
+      "lavender"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lavender",
+    "line": "लैवेंडर यही है",
+    "expected": [
+      "lavender"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-vine",
+    "line": "I notice the vine",
+    "expected": [
+      "vine"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-vine",
+    "line": "बेल यही है",
+    "expected": [
+      "vine"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ivy",
+    "line": "I notice the ivy",
+    "expected": [
+      "ivy"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ivy",
+    "line": "लता यही है",
+    "expected": [
+      "ivy"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-thorn",
+    "line": "I notice the thorn",
+    "expected": [
+      "thorn"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-thorn",
+    "line": "कांटा यही है",
+    "expected": [
+      "thorn"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-petal",
+    "line": "I notice the petal",
+    "expected": [
+      "petal"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-petal",
+    "line": "पंखुड़ी यही है",
+    "expected": [
+      "petal"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-branch",
+    "line": "I notice the branch",
+    "expected": [
+      "branch"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-branch",
+    "line": "शाखा यही है",
+    "expected": [
+      "branch"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-moss",
+    "line": "I notice the moss",
+    "expected": [
+      "moss"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-moss",
+    "line": "काई यही है",
+    "expected": [
+      "moss"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fern",
+    "line": "I notice the fern",
+    "expected": [
+      "fern"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fern",
+    "line": "फर्न यही है",
+    "expected": [
+      "fern"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cactus",
+    "line": "I notice the cactus",
+    "expected": [
+      "cactus"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cactus",
+    "line": "कैक्टस यही है",
+    "expected": [
+      "cactus"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lion",
+    "line": "I notice the lion",
+    "expected": [
+      "lion"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lion",
+    "line": "शेर यही है",
+    "expected": [
+      "lion"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-tiger",
+    "line": "I notice the tiger",
+    "expected": [
+      "tiger"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-tiger",
+    "line": "बाघ यही है",
+    "expected": [
+      "tiger"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fox",
+    "line": "I notice the fox",
+    "expected": [
+      "fox"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fox",
+    "line": "लोमड़ी यही है",
+    "expected": [
+      "fox"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-deer",
+    "line": "I notice the deer",
+    "expected": [
+      "deer"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-deer",
+    "line": "हिरण यही है",
+    "expected": [
+      "deer"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-rabbit",
+    "line": "I notice the rabbit",
+    "expected": [
+      "rabbit"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-rabbit",
+    "line": "खरगोश यही है",
+    "expected": [
+      "rabbit"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-horse",
+    "line": "I notice the horse",
+    "expected": [
+      "horse"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-horse",
+    "line": "घोड़ा यही है",
+    "expected": [
+      "horse"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-elephant",
+    "line": "I notice the elephant",
+    "expected": [
+      "elephant"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-elephant",
+    "line": "हाथी यही है",
+    "expected": [
+      "elephant"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cat",
+    "line": "I notice the cat",
+    "expected": [
+      "cat"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cat",
+    "line": "बिल्ली यही है",
+    "expected": [
+      "cat"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-dog",
+    "line": "I notice the dog",
+    "expected": [
+      "dog"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-dog",
+    "line": "कुत्ता यही है",
+    "expected": [
+      "dog"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-snake",
+    "line": "I notice the snake",
+    "expected": [
+      "snake"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-snake",
+    "line": "साँप यही है",
+    "expected": [
+      "snake"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fish",
+    "line": "I notice the fish",
+    "expected": [
+      "fish"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fish",
+    "line": "मछली यही है",
+    "expected": [
+      "fish"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-dolphin",
+    "line": "I notice the dolphin",
+    "expected": [
+      "dolphin"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-dolphin",
+    "line": "डॉल्फिन यही है",
+    "expected": [
+      "dolphin"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-whale",
+    "line": "I notice the whale",
+    "expected": [
+      "whale"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-whale",
+    "line": "व्हेल यही है",
+    "expected": [
+      "whale"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-swan",
+    "line": "I notice the swan",
+    "expected": [
+      "swan"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-swan",
+    "line": "हंस यही है",
+    "expected": [
+      "swan"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-eagle",
+    "line": "I notice the eagle",
+    "expected": [
+      "eagle"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-eagle",
+    "line": "बाज़ यही है",
+    "expected": [
+      "eagle"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-owl",
+    "line": "I notice the owl",
+    "expected": [
+      "owl"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-owl",
+    "line": "उल्लू यही है",
+    "expected": [
+      "owl"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-sandcastle",
+    "line": "I notice the sandcastle",
+    "expected": [
+      "sandcastle"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-sandcastle",
+    "line": "रेतमहल यही है",
+    "expected": [
+      "sandcastle"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-frost",
+    "line": "I notice the frost",
+    "expected": [
+      "frost"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-frost",
+    "line": "पाला यही है",
+    "expected": [
+      "frost"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-hail",
+    "line": "I notice the hail",
+    "expected": [
+      "hail"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-hail",
+    "line": "ओले यही है",
+    "expected": [
+      "hail"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-mist",
+    "line": "I notice the mist",
+    "expected": [
+      "mist"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-mist",
+    "line": "धुंध यही है",
+    "expected": [
+      "mist"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fog",
+    "line": "I notice the fog",
+    "expected": [
+      "fog"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fog",
+    "line": "कोहरा यही है",
+    "expected": [
+      "fog"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-dew",
+    "line": "I notice the dew",
+    "expected": [
+      "dew"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-dew",
+    "line": "ओस यही है",
+    "expected": [
+      "dew"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-spark",
+    "line": "I notice the spark",
+    "expected": [
+      "spark"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-spark",
+    "line": "चिंगारी यही है",
+    "expected": [
+      "spark"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ember",
+    "line": "I notice the ember",
+    "expected": [
+      "ember"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ember",
+    "line": "अंगारे यही है",
+    "expected": [
+      "ember"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ash",
+    "line": "I notice the ash",
+    "expected": [
+      "ash"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ash",
+    "line": "राख यही है",
+    "expected": [
+      "ash"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-dust",
+    "line": "I notice the dust",
+    "expected": [
+      "dust"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-dust",
+    "line": "धूल यही है",
+    "expected": [
+      "dust"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-crystal",
+    "line": "I notice the crystal",
+    "expected": [
+      "crystal"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-crystal",
+    "line": "स्फटिक यही है",
+    "expected": [
+      "crystal"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-marble",
+    "line": "I notice the marble",
+    "expected": [
+      "marble"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-marble",
+    "line": "संगमरमर यही है",
+    "expected": [
+      "marble"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-glass",
+    "line": "I notice the glassy",
+    "expected": [
+      "glass"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-glass",
+    "line": "काँच यही है",
+    "expected": [
+      "glass"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-steel",
+    "line": "I notice the steel",
+    "expected": [
+      "steel"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-steel",
+    "line": "इस्पात यही है",
+    "expected": [
+      "steel"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-rust",
+    "line": "I notice the rust",
+    "expected": [
+      "rust"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-rust",
+    "line": "जंग यही है",
+    "expected": [
+      "rust"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-clay",
+    "line": "I notice the clay",
+    "expected": [
+      "clay"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-clay",
+    "line": "मिट्टी यही है",
+    "expected": [
+      "clay"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-morning",
+    "line": "I notice the morning",
+    "expected": [
+      "morning"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-morning",
+    "line": "सुबह यही है",
+    "expected": [
+      "morning"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-evening",
+    "line": "I notice the evening",
+    "expected": [
+      "evening"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-evening",
+    "line": "शाम यही है",
+    "expected": [
+      "evening"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-midday",
+    "line": "I notice the midday",
+    "expected": [
+      "midday"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-midday",
+    "line": "दोपहर यही है",
+    "expected": [
+      "midday"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-midwinter",
+    "line": "I notice the midwinter",
+    "expected": [
+      "midwinter"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-midwinter",
+    "line": "शिशिर यही है",
+    "expected": [
+      "midwinter"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-spring",
+    "line": "I notice the springtime",
+    "expected": [
+      "spring"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-spring",
+    "line": "वसंत यही है",
+    "expected": [
+      "spring"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-summer",
+    "line": "I notice the summer",
+    "expected": [
+      "summer"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-summer",
+    "line": "गर्मी यही है",
+    "expected": [
+      "summer"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-autumn",
+    "line": "I notice the autumn",
+    "expected": [
+      "autumn"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-autumn",
+    "line": "पतझड़ यही है",
+    "expected": [
+      "autumn"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-season",
+    "line": "I notice the season",
+    "expected": [
+      "season"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-season",
+    "line": "ऋतु यही है",
+    "expected": [
+      "season"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-calendar",
+    "line": "I notice the calendar",
+    "expected": [
+      "calendar"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-calendar",
+    "line": "पंचांग यही है",
+    "expected": [
+      "calendar"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-weekend",
+    "line": "I notice the weekend",
+    "expected": [
+      "weekend"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-weekend",
+    "line": "सप्ताहांत यही है",
+    "expected": [
+      "weekend"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-tomorrow",
+    "line": "I notice the tomorrow",
+    "expected": [
+      "tomorrow"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-tomorrow",
+    "line": "कलआनेवाला यही है",
+    "expected": [
+      "tomorrow"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-yesterday",
+    "line": "I notice the yesterday",
+    "expected": [
+      "yesterday"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-yesterday",
+    "line": "बीताकल यही है",
+    "expected": [
+      "yesterday"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-anniversary",
+    "line": "I notice the anniversary",
+    "expected": [
+      "anniversary"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-anniversary",
+    "line": "वर्षगाँठ यही है",
+    "expected": [
+      "anniversary"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-deadline",
+    "line": "I notice the deadline",
+    "expected": [
+      "deadline"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-deadline",
+    "line": "समयसीमा यही है",
+    "expected": [
+      "deadline"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-countdown",
+    "line": "I notice the countdown",
+    "expected": [
+      "countdown"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-countdown",
+    "line": "उलटीगिनती यही है",
+    "expected": [
+      "countdown"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-age",
+    "line": "I notice the age",
+    "expected": [
+      "age"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-age",
+    "line": "उम्र यही है",
+    "expected": [
+      "age"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-face",
+    "line": "I notice the face",
+    "expected": [
+      "face"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-face",
+    "line": "चेहरा यही है",
+    "expected": [
+      "face"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-shoulder",
+    "line": "I notice the shoulder",
+    "expected": [
+      "shoulder"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-shoulder",
+    "line": "कंधा यही है",
+    "expected": [
+      "shoulder"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-foot",
+    "line": "I notice the foot",
+    "expected": [
+      "foot"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-foot",
+    "line": "पैर यही है",
+    "expected": [
+      "foot"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-footprint",
+    "line": "I notice the footprint",
+    "expected": [
+      "footprint"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-footprint",
+    "line": "पदचिह्न यही है",
+    "expected": [
+      "footprint"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-skin",
+    "line": "I notice the skin",
+    "expected": [
+      "skin"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-skin",
+    "line": "त्वचा यही है",
+    "expected": [
+      "skin"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-blood",
+    "line": "I notice the blood",
+    "expected": [
+      "blood"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-blood",
+    "line": "रक्त यही है",
+    "expected": [
+      "blood"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-breath",
+    "line": "I notice the breath",
+    "expected": [
+      "breath"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-breath",
+    "line": "साँसें यही है",
+    "expected": [
+      "breath"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-heartbeat",
+    "line": "I notice the heartbeat",
+    "expected": [
+      "heartbeat"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-heartbeat",
+    "line": "धड़कन यही है",
+    "expected": [
+      "heartbeat"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-pulse",
+    "line": "I notice the pulse",
+    "expected": [
+      "pulse"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-pulse",
+    "line": "नब्ज यही है",
+    "expected": [
+      "pulse"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-blush",
+    "line": "I notice the blush",
+    "expected": [
+      "blush"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-blush",
+    "line": "लाली यही है",
+    "expected": [
+      "blush"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-hair",
+    "line": "I notice the hair",
+    "expected": [
+      "hair"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-hair",
+    "line": "बाल यही है",
+    "expected": [
+      "hair"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-backbone",
+    "line": "I notice the backbone",
+    "expected": [
+      "backbone"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-backbone",
+    "line": "रीढ़ यही है",
+    "expected": [
+      "backbone"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-bones",
+    "line": "I notice the bone",
+    "expected": [
+      "bones"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-bones",
+    "line": "हड्डी यही है",
+    "expected": [
+      "bones"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-scar",
+    "line": "I notice the scar",
+    "expected": [
+      "scar"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-scar",
+    "line": "ज़ख्म यही है",
+    "expected": [
+      "scar"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fingerprint",
+    "line": "I notice the fingerprint",
+    "expected": [
+      "fingerprint"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fingerprint",
+    "line": "अंगुलिचिह्न यही है",
+    "expected": [
+      "fingerprint"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fist",
+    "line": "I notice the fist",
+    "expected": [
+      "fist"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fist",
+    "line": "मुट्ठी यही है",
+    "expected": [
+      "fist"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-child",
+    "line": "I notice the child",
+    "expected": [
+      "child"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-child",
+    "line": "बचपन यही है",
+    "expected": [
+      "child"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-mother",
+    "line": "I notice the mother",
+    "expected": [
+      "mother"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-mother",
+    "line": "माँ यही है",
+    "expected": [
+      "mother"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-father",
+    "line": "I notice the father",
+    "expected": [
+      "father"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-father",
+    "line": "पिता यही है",
+    "expected": [
+      "father"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-family",
+    "line": "I notice the family",
+    "expected": [
+      "family"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-family",
+    "line": "परिवार यही है",
+    "expected": [
+      "family"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-friend",
+    "line": "I notice the friend",
+    "expected": [
+      "friend"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-friend",
+    "line": "दोस्त यही है",
+    "expected": [
+      "friend"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-stranger",
+    "line": "I notice the stranger",
+    "expected": [
+      "stranger"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-stranger",
+    "line": "अजनबी यही है",
+    "expected": [
+      "stranger"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-hero",
+    "line": "I notice the hero",
+    "expected": [
+      "hero"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-hero",
+    "line": "नायक यही है",
+    "expected": [
+      "hero"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-soldier",
+    "line": "I notice the soldier",
+    "expected": [
+      "soldier"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-soldier",
+    "line": "सैनिक यही है",
+    "expected": [
+      "soldier"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-angel",
+    "line": "I notice the angel",
+    "expected": [
+      "angel"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-angel",
+    "line": "फ़रिश्ता यही है",
+    "expected": [
+      "angel"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-devil",
+    "line": "I notice the devil",
+    "expected": [
+      "devil"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-devil",
+    "line": "शैतान यही है",
+    "expected": [
+      "devil"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ghost",
+    "line": "I notice the ghost",
+    "expected": [
+      "ghost"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ghost",
+    "line": "भूत यही है",
+    "expected": [
+      "ghost"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-statue",
+    "line": "I notice the statue",
+    "expected": [
+      "statue"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-statue",
+    "line": "मूर्ति यही है",
+    "expected": [
+      "statue"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-couple",
+    "line": "I notice the couple",
+    "expected": [
+      "couple"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-couple",
+    "line": "जोड़ी यही है",
+    "expected": [
+      "couple"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-crowd",
+    "line": "I notice the crowd",
+    "expected": [
+      "crowd"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-crowd",
+    "line": "भीड़ यही है",
+    "expected": [
+      "crowd"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-pilgrim",
+    "line": "I notice the pilgrim",
+    "expected": [
+      "pilgrim"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-pilgrim",
+    "line": "तीर्थयात्री यही है",
+    "expected": [
+      "pilgrim"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-guardian",
+    "line": "I notice the guardian",
+    "expected": [
+      "guardian"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-guardian",
+    "line": "रक्षक यही है",
+    "expected": [
+      "guardian"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-castle",
+    "line": "I notice the castle",
+    "expected": [
+      "castle"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-castle",
+    "line": "किला यही है",
+    "expected": [
+      "castle"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-tower",
+    "line": "I notice the tower",
+    "expected": [
+      "tower"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-tower",
+    "line": "मीनार यही है",
+    "expected": [
+      "tower"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-roof",
+    "line": "I notice the roof",
+    "expected": [
+      "roof"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-roof",
+    "line": "छत यही है",
+    "expected": [
+      "roof"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-wall",
+    "line": "I notice the wall",
+    "expected": [
+      "wall"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-wall",
+    "line": "दीवार यही है",
+    "expected": [
+      "wall"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fence",
+    "line": "I notice the fence",
+    "expected": [
+      "fence"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fence",
+    "line": "बाड़ यही है",
+    "expected": [
+      "fence"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-balcony",
+    "line": "I notice the balcony",
+    "expected": [
+      "balcony"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-balcony",
+    "line": "बालकनी यही है",
+    "expected": [
+      "balcony"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-tunnel",
+    "line": "I notice the tunnel",
+    "expected": [
+      "tunnel"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-tunnel",
+    "line": "सुरंग यही है",
+    "expected": [
+      "tunnel"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-arch",
+    "line": "I notice the arch",
+    "expected": [
+      "arch"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-arch",
+    "line": "मेहराब यही है",
+    "expected": [
+      "arch"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-temple",
+    "line": "I notice the temple",
+    "expected": [
+      "temple"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-temple",
+    "line": "मंदिर यही है",
+    "expected": [
+      "temple"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-church",
+    "line": "I notice the church",
+    "expected": [
+      "church"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-church",
+    "line": "गिरजाघर यही है",
+    "expected": [
+      "church"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-mosque",
+    "line": "I notice the mosque",
+    "expected": [
+      "mosque"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-mosque",
+    "line": "मस्जिद यही है",
+    "expected": [
+      "mosque"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-palace",
+    "line": "I notice the palace",
+    "expected": [
+      "palace"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-palace",
+    "line": "महल यही है",
+    "expected": [
+      "palace"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cabin",
+    "line": "I notice the cabin",
+    "expected": [
+      "cabin"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cabin",
+    "line": "झोपड़ी यही है",
+    "expected": [
+      "cabin"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lighthouse",
+    "line": "I notice the lighthouse",
+    "expected": [
+      "lighthouse"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lighthouse",
+    "line": "दीपस्तंभ यही है",
+    "expected": [
+      "lighthouse"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ruin",
+    "line": "I notice the ruin",
+    "expected": [
+      "ruin"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ruin",
+    "line": "खंडहर यही है",
+    "expected": [
+      "ruin"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-courtyard",
+    "line": "I notice the courtyard",
+    "expected": [
+      "courtyard"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-courtyard",
+    "line": "आँगन यही है",
+    "expected": [
+      "courtyard"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-street",
+    "line": "I notice the street",
+    "expected": [
+      "street"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-street",
+    "line": "गली यही है",
+    "expected": [
+      "street"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-path",
+    "line": "I notice the path",
+    "expected": [
+      "path"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-path",
+    "line": "पथ यही है",
+    "expected": [
+      "path"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-crossroads",
+    "line": "I notice the crossroads",
+    "expected": [
+      "crossroads"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-crossroads",
+    "line": "चौराहा यही है",
+    "expected": [
+      "crossroads"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-railroad",
+    "line": "I notice the railroad",
+    "expected": [
+      "railroad"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-railroad",
+    "line": "पटरी यही है",
+    "expected": [
+      "railroad"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-bus",
+    "line": "I notice the bus",
+    "expected": [
+      "bus"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-bus",
+    "line": "बसगाड़ी यही है",
+    "expected": [
+      "bus"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-bicycle",
+    "line": "I notice the bicycle",
+    "expected": [
+      "bicycle"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-bicycle",
+    "line": "साइकिल यही है",
+    "expected": [
+      "bicycle"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-motorcycle",
+    "line": "I notice the motorcycle",
+    "expected": [
+      "motorcycle"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "literal-truck",
+    "line": "I notice the truck",
+    "expected": [
+      "truck"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-truck",
+    "line": "लॉरी यही है",
+    "expected": [
+      "truck"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-submarine",
+    "line": "I notice the submarine",
+    "expected": [
+      "submarine"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-submarine",
+    "line": "पनडुब्बी यही है",
+    "expected": [
+      "submarine"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-harbor",
+    "line": "I notice the harbor",
+    "expected": [
+      "harbor"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-harbor",
+    "line": "बंदरगाह यही है",
+    "expected": [
+      "harbor"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-dock",
+    "line": "I notice the dock",
+    "expected": [
+      "dock"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-dock",
+    "line": "घाट यही है",
+    "expected": [
+      "dock"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-suitcase",
+    "line": "I notice the suitcase",
+    "expected": [
+      "suitcase"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-suitcase",
+    "line": "सूटकेस यही है",
+    "expected": [
+      "suitcase"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-map",
+    "line": "I notice the map",
+    "expected": [
+      "map"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-map",
+    "line": "नक्शा यही है",
+    "expected": [
+      "map"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ticket",
+    "line": "I notice the ticket",
+    "expected": [
+      "ticket"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ticket",
+    "line": "टिकट यही है",
+    "expected": [
+      "ticket"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-wheel",
+    "line": "I notice the wheel",
+    "expected": [
+      "wheel"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-wheel",
+    "line": "पहिया यही है",
+    "expected": [
+      "wheel"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-trail",
+    "line": "I notice the trail",
+    "expected": [
+      "trail"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-trail",
+    "line": "पगडंडी यही है",
+    "expected": [
+      "trail"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lock",
+    "line": "I notice the lock",
+    "expected": [
+      "lock"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lock",
+    "line": "ताला यही है",
+    "expected": [
+      "lock"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-locket",
+    "line": "I notice the locket",
+    "expected": [
+      "locket"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-locket",
+    "line": "लॉकेट यही है",
+    "expected": [
+      "locket"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ring",
+    "line": "I notice the ring",
+    "expected": [
+      "ring"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ring",
+    "line": "अंगूठी यही है",
+    "expected": [
+      "ring"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-bracelet",
+    "line": "I notice the bracelet",
+    "expected": [
+      "bracelet"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-bracelet",
+    "line": "कंगन यही है",
+    "expected": [
+      "bracelet"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-necklace",
+    "line": "I notice the necklace",
+    "expected": [
+      "necklace"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-necklace",
+    "line": "हार यही है",
+    "expected": [
+      "necklace"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ribbon",
+    "line": "I notice the ribbon",
+    "expected": [
+      "ribbon"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ribbon",
+    "line": "फीता यही है",
+    "expected": [
+      "ribbon"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-bow",
+    "line": "I notice the bows",
+    "expected": [
+      "bow"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-bow",
+    "line": "धनुष यही है",
+    "expected": [
+      "bow"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-knot",
+    "line": "I notice the knot",
+    "expected": [
+      "knot"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-knot",
+    "line": "गांठ यही है",
+    "expected": [
+      "knot"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-scissors",
+    "line": "I notice the scissors",
+    "expected": [
+      "scissors"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-scissors",
+    "line": "कैंची यही है",
+    "expected": [
+      "scissors"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-pen",
+    "line": "I notice the pen",
+    "expected": [
+      "pen"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-pen",
+    "line": "कलम यही है",
+    "expected": [
+      "pen"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ink",
+    "line": "I notice the ink",
+    "expected": [
+      "ink"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ink",
+    "line": "स्याही यही है",
+    "expected": [
+      "ink"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-scroll",
+    "line": "I notice the scroll",
+    "expected": [
+      "scroll"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-scroll",
+    "line": "पांडुलिपि यही है",
+    "expected": [
+      "scroll"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-diary",
+    "line": "I notice the diary",
+    "expected": [
+      "diary"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-diary",
+    "line": "डायरी यही है",
+    "expected": [
+      "diary"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-stamp",
+    "line": "I notice the stamp",
+    "expected": [
+      "stamp"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-stamp",
+    "line": "डाकटिकट यही है",
+    "expected": [
+      "stamp"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-seal",
+    "line": "I notice the seals",
+    "expected": [
+      "seal"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-seal",
+    "line": "मुहर यही है",
+    "expected": [
+      "seal"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-medal",
+    "line": "I notice the medal",
+    "expected": [
+      "medal"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-medal",
+    "line": "पदक यही है",
+    "expected": [
+      "medal"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-chair",
+    "line": "I notice the chair",
+    "expected": [
+      "chair"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-chair",
+    "line": "कुर्सी यही है",
+    "expected": [
+      "chair"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-table",
+    "line": "I notice the table",
+    "expected": [
+      "table"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-table",
+    "line": "मेज़ यही है",
+    "expected": [
+      "table"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-bed",
+    "line": "I notice the bed",
+    "expected": [
+      "bed"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-bed",
+    "line": "बिस्तर यही है",
+    "expected": [
+      "bed"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-pillow",
+    "line": "I notice the pillow",
+    "expected": [
+      "pillow"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-pillow",
+    "line": "तकिया यही है",
+    "expected": [
+      "pillow"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-blanket",
+    "line": "I notice the blanket",
+    "expected": [
+      "blanket"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-blanket",
+    "line": "कंबल यही है",
+    "expected": [
+      "blanket"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-curtain",
+    "line": "I notice the curtain",
+    "expected": [
+      "curtain"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-curtain",
+    "line": "पर्दा यही है",
+    "expected": [
+      "curtain"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-couch",
+    "line": "I notice the couch",
+    "expected": [
+      "couch"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-couch",
+    "line": "सोफ़ा यही है",
+    "expected": [
+      "couch"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-lamp",
+    "line": "I notice the lamp",
+    "expected": [
+      "lamp"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-lamp",
+    "line": "चिराग यही है",
+    "expected": [
+      "lamp"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-chandelier",
+    "line": "I notice the chandelier",
+    "expected": [
+      "chandelier"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-chandelier",
+    "line": "झूमर यही है",
+    "expected": [
+      "chandelier"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cup",
+    "line": "I notice the cup",
+    "expected": [
+      "cup"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cup",
+    "line": "प्याला यही है",
+    "expected": [
+      "cup"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-teapot",
+    "line": "I notice the teapot",
+    "expected": [
+      "teapot"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-teapot",
+    "line": "केतली यही है",
+    "expected": [
+      "teapot"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-plate",
+    "line": "I notice the plate",
+    "expected": [
+      "plate"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-plate",
+    "line": "थाली यही है",
+    "expected": [
+      "plate"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-spoon",
+    "line": "I notice the spoon",
+    "expected": [
+      "spoon"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-spoon",
+    "line": "चम्मच यही है",
+    "expected": [
+      "spoon"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-fork",
+    "line": "I notice the fork",
+    "expected": [
+      "fork"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-fork",
+    "line": "कांटे यही है",
+    "expected": [
+      "fork"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-bowl",
+    "line": "I notice the bowl",
+    "expected": [
+      "bowl"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-bowl",
+    "line": "कटोरा यही है",
+    "expected": [
+      "bowl"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-vase",
+    "line": "I notice the vase",
+    "expected": [
+      "vase"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-vase",
+    "line": "फूलदान यही है",
+    "expected": [
+      "vase"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-piano",
+    "line": "I notice the piano",
+    "expected": [
+      "piano"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-piano",
+    "line": "पियानो यही है",
+    "expected": [
+      "piano"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-violin",
+    "line": "I notice the violin",
+    "expected": [
+      "violin"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-violin",
+    "line": "वायलिन यही है",
+    "expected": [
+      "violin"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cello",
+    "line": "I notice the cello",
+    "expected": [
+      "cello"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cello",
+    "line": "चेलो यही है",
+    "expected": [
+      "cello"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-trumpet",
+    "line": "I notice the trumpet",
+    "expected": [
+      "trumpet"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-trumpet",
+    "line": "तुरही यही है",
+    "expected": [
+      "trumpet"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-saxophone",
+    "line": "I notice the saxophone",
+    "expected": [
+      "saxophone"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-saxophone",
+    "line": "सैक्सोफोन यही है",
+    "expected": [
+      "saxophone"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-drum",
+    "line": "I notice the drum",
+    "expected": [
+      "drum"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-drum",
+    "line": "ढोल यही है",
+    "expected": [
+      "drum"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-flute",
+    "line": "I notice the flute",
+    "expected": [
+      "flute"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-flute",
+    "line": "बाँसुरी यही है",
+    "expected": [
+      "flute"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-harp",
+    "line": "I notice the harp",
+    "expected": [
+      "harp"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-harp",
+    "line": "वीणा यही है",
+    "expected": [
+      "harp"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-microphone",
+    "line": "I notice the microphone",
+    "expected": [
+      "microphone"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-microphone",
+    "line": "माइक यही है",
+    "expected": [
+      "microphone"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-headphones",
+    "line": "I notice the headphones",
+    "expected": [
+      "headphones"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-headphones",
+    "line": "हेडफोन यही है",
+    "expected": [
+      "headphones"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-speaker",
+    "line": "I notice the speaker",
+    "expected": [
+      "speaker"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-speaker",
+    "line": "स्पीकर यही है",
+    "expected": [
+      "speaker"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-radio",
+    "line": "I notice the radio",
+    "expected": [
+      "radio"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-radio",
+    "line": "रेडियो यही है",
+    "expected": [
+      "radio"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-cassette",
+    "line": "I notice the cassette",
+    "expected": [
+      "cassette"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-cassette",
+    "line": "कैसेट यही है",
+    "expected": [
+      "cassette"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-equalizer",
+    "line": "I notice the equalizer",
+    "expected": [
+      "equalizer"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-equalizer",
+    "line": "समकारी यही है",
+    "expected": [
+      "equalizer"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-metronome",
+    "line": "I notice the metronome",
+    "expected": [
+      "metronome"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-metronome",
+    "line": "तालमापक यही है",
+    "expected": [
+      "metronome"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-concert",
+    "line": "I notice the concert",
+    "expected": [
+      "concert"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-concert",
+    "line": "महफ़िल यही है",
+    "expected": [
+      "concert"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-resilience",
+    "line": "I notice the resilience",
+    "expected": [
+      "resilience"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-resilience",
+    "line": "दृढ़ता यही है",
+    "expected": [
+      "resilience"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-ambition",
+    "line": "I notice the ambition",
+    "expected": [
+      "ambition"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-ambition",
+    "line": "महत्वाकांक्षा यही है",
+    "expected": [
+      "ambition"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-pride",
+    "line": "I notice the pride",
+    "expected": [
+      "pride"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-pride",
+    "line": "गर्व यही है",
+    "expected": [
+      "pride"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-shame",
+    "line": "I notice the shame",
+    "expected": [
+      "shame"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-shame",
+    "line": "शर्म यही है",
+    "expected": [
+      "shame"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-envy",
+    "line": "I notice the envy",
+    "expected": [
+      "envy"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-envy",
+    "line": "ईर्ष्या यही है",
+    "expected": [
+      "envy"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-jealousy",
+    "line": "I notice the jealousy",
+    "expected": [
+      "jealousy"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-jealousy",
+    "line": "जलन यही है",
+    "expected": [
+      "jealousy"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-peace",
+    "line": "I notice the peace",
+    "expected": [
+      "peace"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-peace",
+    "line": "शांति यही है",
+    "expected": [
+      "peace"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-chaos",
+    "line": "I notice the chaos",
+    "expected": [
+      "chaos"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-chaos",
+    "line": "अराजकता यही है",
+    "expected": [
+      "chaos"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-despair",
+    "line": "I notice the despair",
+    "expected": [
+      "despair"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-despair",
+    "line": "मायूसी यही है",
+    "expected": [
+      "despair"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-comfort",
+    "line": "I notice the comfort",
+    "expected": [
+      "comfort"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-comfort",
+    "line": "सांत्वना यही है",
+    "expected": [
+      "comfort"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-forgiveness",
+    "line": "I notice the forgiveness",
+    "expected": [
+      "forgiveness"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-forgiveness",
+    "line": "क्षमा यही है",
+    "expected": [
+      "forgiveness"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-temptation",
+    "line": "I notice the temptation",
+    "expected": [
+      "temptation"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-temptation",
+    "line": "प्रलोभन यही है",
+    "expected": [
+      "temptation"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-obsession",
+    "line": "I notice the obsession",
+    "expected": [
+      "obsession"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-obsession",
+    "line": "जुनून यही है",
+    "expected": [
+      "obsession"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-belonging",
+    "line": "I notice the belonging",
+    "expected": [
+      "belonging"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-belonging",
+    "line": "अपनापन यही है",
+    "expected": [
+      "belonging"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-goodbye",
+    "line": "I notice the goodbye",
+    "expected": [
+      "goodbye"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-goodbye",
+    "line": "अलविदा यही है",
+    "expected": [
+      "goodbye"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "literal-reunion",
+    "line": "I notice the reunion",
+    "expected": [
+      "reunion"
+    ],
+    "cohort": "subject",
+    "language": "en"
+  },
+  {
+    "id": "hindi-reunion",
+    "line": "पुनर्मिलन यही है",
+    "expected": [
+      "reunion"
+    ],
+    "cohort": "multilingual",
+    "language": "hi"
+  },
+  {
+    "id": "phrase-existing-0",
+    "line": "miles away",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-1",
+    "line": "far away",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-2",
+    "line": "out of reach",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-3",
+    "line": "without you",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-4",
+    "line": "missing you",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-5",
+    "line": "miss you",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-6",
+    "line": "hold me",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-7",
+    "line": "hold you",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-8",
+    "line": "each other",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-9",
+    "line": "by my side",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-10",
+    "line": "by your side",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-11",
+    "line": "come back",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-12",
+    "line": "feel you close",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-13",
+    "line": "held its breath",
+    "expected": [
+      "silence"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-14",
+    "line": "we never said",
+    "expected": [
+      "silence"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-15",
+    "line": "set me free",
+    "expected": [
+      "freedom"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-16",
+    "line": "let me go",
+    "expected": [
+      "freedom"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-17",
+    "line": "let it go",
+    "expected": [
+      "freedom"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-18",
+    "line": "fall in love",
+    "expected": [
+      "affection"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-19",
+    "line": "fall for you",
+    "expected": [
+      "affection"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-20",
+    "line": "fall apart",
+    "expected": [
+      "fracture"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-21",
+    "line": "falling apart",
+    "expected": [
+      "fracture"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-22",
+    "line": "start again",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-23",
+    "line": "new beginning",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-24",
+    "line": "better days",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-25",
+    "line": "nothing to say",
+    "expected": [
+      "silence"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-26",
+    "line": "words unsaid",
+    "expected": [
+      "silence"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-27",
+    "line": "tere bina",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-28",
+    "line": "tum bin",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-29",
+    "line": "तेरे बिना",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-30",
+    "line": "तुम बिन",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-31",
+    "line": "mere paas",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-32",
+    "line": "मेरे पास",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-33",
+    "line": "haath thaam",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-34",
+    "line": "take my hand",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-35",
+    "line": "in your arms",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-36",
+    "line": "in my arms",
+    "expected": [
+      "together"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-37",
+    "line": "lean on me",
+    "expected": [
+      "trust"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-38",
+    "line": "count on me",
+    "expected": [
+      "trust"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-39",
+    "line": "believe in us",
+    "expected": [
+      "trust"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-40",
+    "line": "hold on",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-41",
+    "line": "keep going",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-42",
+    "line": "stand my ground",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-43",
+    "line": "stand your ground",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-44",
+    "line": "not afraid",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-45",
+    "line": "no fear",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-46",
+    "line": "give up",
+    "expected": [
+      "surrender"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-47",
+    "line": "give in",
+    "expected": [
+      "surrender"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-48",
+    "line": "lay it down",
+    "expected": [
+      "surrender"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-49",
+    "line": "want you",
+    "expected": [
+      "desire"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-50",
+    "line": "under my skin",
+    "expected": [
+      "desire"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-51",
+    "line": "need you",
+    "expected": [
+      "longing"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-52",
+    "line": "wish you were",
+    "expected": [
+      "longing"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-53",
+    "line": "aching for",
+    "expected": [
+      "longing"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-54",
+    "line": "all i need",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-55",
+    "line": "only you",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-56",
+    "line": "thank you",
+    "expected": [
+      "gratitude"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-57",
+    "line": "thanks to you",
+    "expected": [
+      "gratitude"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-58",
+    "line": "let you down",
+    "expected": [
+      "regret"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-59",
+    "line": "forgive me",
+    "expected": [
+      "regret"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-60",
+    "line": "forgive you",
+    "expected": [
+      "healing"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-61",
+    "line": "moving on",
+    "expected": [
+      "healing"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-62",
+    "line": "piece by piece",
+    "expected": [
+      "healing"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-63",
+    "line": "broke your promise",
+    "expected": [
+      "betrayal"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-64",
+    "line": "broke my trust",
+    "expected": [
+      "betrayal"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-65",
+    "line": "wait for you",
+    "expected": [
+      "patience"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-66",
+    "line": "waiting for you",
+    "expected": [
+      "patience"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-67",
+    "line": "shooting star",
+    "expected": [
+      "comet"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-68",
+    "line": "shooting stars",
+    "expected": [
+      "comet"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-69",
+    "line": "break of dawn",
+    "expected": [
+      "sunrise"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-70",
+    "line": "setting sun",
+    "expected": [
+      "sunset"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-71",
+    "line": "silver lining",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-72",
+    "line": "rock and roll",
+    "expected": [
+      "music"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-73",
+    "line": "burning bridges",
+    "expected": [
+      "fracture"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-74",
+    "line": "lost my way",
+    "expected": [
+      "confusion"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-75",
+    "line": "don't know",
+    "expected": [
+      "confusion"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-76",
+    "line": "found myself",
+    "expected": [
+      "discovery"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-77",
+    "line": "found a way",
+    "expected": [
+      "discovery"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-78",
+    "line": "tera intezaar",
+    "expected": [
+      "patience"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-79",
+    "line": "तेरा इंतज़ार",
+    "expected": [
+      "patience"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-80",
+    "line": "तेरा इंतजार",
+    "expected": [
+      "patience"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-81",
+    "line": "mujhpe bharosa",
+    "expected": [
+      "trust"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-82",
+    "line": "मुझ पर भरोसा",
+    "expected": [
+      "trust"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-83",
+    "line": "सिर्फ तुम",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-84",
+    "line": "sirf tum",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-85",
+    "line": "हार मत मान",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-existing-86",
+    "line": "haar mat maan",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "idiom-0",
+    "line": "on the other hand",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-1",
+    "line": "give me a hand",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-2",
+    "line": "the key to everything",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-3",
+    "line": "a train of thought",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-4",
+    "line": "book a room",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-5",
+    "line": "sleep on it",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-6",
+    "line": "a chain of events",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-7",
+    "line": "rock the boat",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-8",
+    "line": "head in the clouds",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-9",
+    "line": "heart of stone",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-10",
+    "line": "needle in a haystack",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-11",
+    "line": "under the umbrella",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-12",
+    "line": "cold as ice",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "idiom-13",
+    "line": "call it what you want",
+    "expected": [],
+    "cohort": "idiom",
+    "language": "en"
+  },
+  {
+    "id": "unclassified-0",
+    "line": "anything at all",
+    "expected": [],
+    "cohort": "unclassified",
+    "language": "mixed"
+  },
+  {
+    "id": "unclassified-1",
+    "line": "oh oh oh",
+    "expected": [],
+    "cohort": "unclassified",
+    "language": "mixed"
+  },
+  {
+    "id": "unclassified-2",
+    "line": "la la la",
+    "expected": [],
+    "cohort": "unclassified",
+    "language": "mixed"
+  },
+  {
+    "id": "unclassified-3",
+    "line": "君と夜を歩く",
+    "expected": [],
+    "cohort": "unclassified",
+    "language": "mixed"
+  },
+  {
+    "id": "unclassified-4",
+    "line": "تمہیں کیا معلوم",
+    "expected": [],
+    "cohort": "unclassified",
+    "language": "mixed"
+  },
+  {
+    "id": "unclassified-5",
+    "line": "बस यूँ ही",
+    "expected": [],
+    "cohort": "unclassified",
+    "language": "mixed"
+  },
+  {
+    "id": "unclassified-6",
+    "line": "nothing else matters to me",
+    "expected": [],
+    "cohort": "unclassified",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-0",
+    "line": "black hole",
+    "expected": [
+      "blackHole"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-1",
+    "line": "black holes",
+    "expected": [
+      "blackHole"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-2",
+    "line": "solar system",
+    "expected": [
+      "solarSystem"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-3",
+    "line": "solar systems",
+    "expected": [
+      "solarSystem"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-4",
+    "line": "milky way",
+    "expected": [
+      "cosmos"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-5",
+    "line": "northern lights",
+    "expected": [
+      "aurora"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-6",
+    "line": "shoot for the stars",
+    "expected": [
+      "ambition"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-7",
+    "line": "reach for the stars",
+    "expected": [
+      "ambition"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-8",
+    "line": "sand castle",
+    "expected": [
+      "sandcastle"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-9",
+    "line": "sand castles",
+    "expected": [
+      "sandcastle"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-10",
+    "line": "water fall",
+    "expected": [
+      "waterfall"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-11",
+    "line": "ocean shore",
+    "expected": [
+      "coast"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-12",
+    "line": "sea shore",
+    "expected": [
+      "coast"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-13",
+    "line": "rolling fields",
+    "expected": [
+      "field"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-14",
+    "line": "lotus flower",
+    "expected": [
+      "lotus"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-15",
+    "line": "jasmine flower",
+    "expected": [
+      "jasmine"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-16",
+    "line": "sun flower",
+    "expected": [
+      "sunflower"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-17",
+    "line": "four leaf clover",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-18",
+    "line": "cold shoulder",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-19",
+    "line": "under your skin",
+    "expected": [
+      "desire"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-20",
+    "line": "under the skin",
+    "expected": [
+      "desire"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-21",
+    "line": "blood runs cold",
+    "expected": [
+      "tension"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-22",
+    "line": "blood running cold",
+    "expected": [
+      "tension"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-23",
+    "line": "catch my breath",
+    "expected": [
+      "breath"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-24",
+    "line": "catch your breath",
+    "expected": [
+      "breath"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-25",
+    "line": "take my breath away",
+    "expected": [
+      "desire"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-26",
+    "line": "take your breath away",
+    "expected": [
+      "desire"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-27",
+    "line": "find my feet",
+    "expected": [
+      "healing"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-28",
+    "line": "find your feet",
+    "expected": [
+      "healing"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-29",
+    "line": "feet on the ground",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-30",
+    "line": "on my knees",
+    "expected": [
+      "surrender"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-31",
+    "line": "on your knees",
+    "expected": [
+      "surrender"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-32",
+    "line": "back on my feet",
+    "expected": [
+      "resilience"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-33",
+    "line": "back on your feet",
+    "expected": [
+      "resilience"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-34",
+    "line": "like a rolling stone",
+    "expected": [
+      "journey"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-35",
+    "line": "walls between us",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-36",
+    "line": "build a wall",
+    "expected": [
+      "wall"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-37",
+    "line": "walls come down",
+    "expected": [
+      "healing"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-38",
+    "line": "burn the bridge",
+    "expected": [
+      "fracture"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-39",
+    "line": "cross that bridge",
+    "expected": [
+      "bridge"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-40",
+    "line": "cross this bridge",
+    "expected": [
+      "bridge"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-41",
+    "line": "light at the end",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-42",
+    "line": "beyond the horizon",
+    "expected": [
+      "horizon"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-43",
+    "line": "road less traveled",
+    "expected": [
+      "journey"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-44",
+    "line": "road less travelled",
+    "expected": [
+      "journey"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-45",
+    "line": "at a crossroads",
+    "expected": [
+      "crossroads"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-46",
+    "line": "off the rails",
+    "expected": [
+      "chaos"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-47",
+    "line": "turn back time",
+    "expected": [
+      "regret"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-48",
+    "line": "turn back the clock",
+    "expected": [
+      "regret"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-49",
+    "line": "time stood still",
+    "expected": [
+      "silence"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-50",
+    "line": "time stands still",
+    "expected": [
+      "silence"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-51",
+    "line": "once upon a time",
+    "expected": [
+      "book"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-52",
+    "line": "days gone by",
+    "expected": [
+      "memory"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-53",
+    "line": "years gone by",
+    "expected": [
+      "memory"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-54",
+    "line": "back to yesterday",
+    "expected": [
+      "memory"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-55",
+    "line": "new tomorrow",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-56",
+    "line": "better tomorrow",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-57",
+    "line": "seasons change",
+    "expected": [
+      "season"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-58",
+    "line": "season changes",
+    "expected": [
+      "season"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-59",
+    "line": "end of summer",
+    "expected": [
+      "summer"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-60",
+    "line": "autumn leaves",
+    "expected": [
+      "autumn"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-61",
+    "line": "spring is here",
+    "expected": [
+      "spring"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-62",
+    "line": "broke my heart",
+    "expected": [
+      "fracture"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-63",
+    "line": "broke your heart",
+    "expected": [
+      "fracture"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-64",
+    "line": "broken promises",
+    "expected": [
+      "betrayal"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-65",
+    "line": "out of love",
+    "expected": [
+      "sadness"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-66",
+    "line": "let love in",
+    "expected": [
+      "affection"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-67",
+    "line": "made for each other",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-68",
+    "line": "never let you go",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-69",
+    "line": "never give up",
+    "expected": [
+      "resilience"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-70",
+    "line": "never give in",
+    "expected": [
+      "resilience"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-71",
+    "line": "give me strength",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-72",
+    "line": "give you strength",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-73",
+    "line": "make it through",
+    "expected": [
+      "resilience"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-74",
+    "line": "through thick and thin",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-75",
+    "line": "second chance",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-76",
+    "line": "another chance",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-77",
+    "line": "stay with me",
+    "expected": [
+      "together"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-78",
+    "line": "stay by me",
+    "expected": [
+      "together"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-79",
+    "line": "say goodbye",
+    "expected": [
+      "goodbye"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-80",
+    "line": "say farewell",
+    "expected": [
+      "goodbye"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-81",
+    "line": "welcome back",
+    "expected": [
+      "reunion"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-82",
+    "line": "forgive and forget",
+    "expected": [
+      "forgiveness"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-83",
+    "line": "make amends",
+    "expected": [
+      "forgiveness"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-84",
+    "line": "let the anger go",
+    "expected": [
+      "forgiveness"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-85",
+    "line": "green with envy",
+    "expected": [
+      "envy"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-86",
+    "line": "at peace",
+    "expected": [
+      "peace"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-87",
+    "line": "peace of mind",
+    "expected": [
+      "peace"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-88",
+    "line": "in one piece",
+    "expected": [
+      "healing"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-89",
+    "line": "safe and sound",
+    "expected": [
+      "comfort"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-90",
+    "line": "you belong here",
+    "expected": [
+      "belonging"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-91",
+    "line": "i belong here",
+    "expected": [
+      "belonging"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-92",
+    "line": "where i belong",
+    "expected": [
+      "belonging"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-93",
+    "line": "home is with you",
+    "expected": [
+      "belonging"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-94",
+    "line": "leave me alone",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-95",
+    "line": "a place to hide",
+    "expected": [
+      "comfort"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-96",
+    "line": "broken record",
+    "expected": [
+      "obsession"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-97",
+    "line": "beat of my heart",
+    "expected": [
+      "heartbeat"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-98",
+    "line": "beat of your heart",
+    "expected": [
+      "heartbeat"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-99",
+    "line": "hear my heartbeat",
+    "expected": [
+      "heartbeat"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-100",
+    "line": "your voice echoes",
+    "expected": [
+      "voice"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-101",
+    "line": "take a bow",
+    "expected": [
+      "celebration"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-102",
+    "line": "face the music",
+    "expected": [
+      "courage"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-103",
+    "line": "change my tune",
+    "expected": [
+      "discovery"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-104",
+    "line": "change your tune",
+    "expected": [
+      "discovery"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-105",
+    "line": "sing in harmony",
+    "expected": [
+      "music"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-106",
+    "line": "माँ की गोद",
+    "expected": [
+      "comfort"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-107",
+    "line": "मां की गोद",
+    "expected": [
+      "comfort"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-108",
+    "line": "घर लौट आओ",
+    "expected": [
+      "reunion"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-109",
+    "line": "वापस आओ",
+    "expected": [
+      "reunion"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-110",
+    "line": "दिल की धड़कन",
+    "expected": [
+      "heartbeat"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-111",
+    "line": "दिल की धड़कनों",
+    "expected": [
+      "heartbeat"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-112",
+    "line": "नया सवेरा",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-113",
+    "line": "हिम्मत मत हार",
+    "expected": [
+      "resilience"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-114",
+    "line": "हाथ मत छोड़ना",
+    "expected": [
+      "devotion"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-115",
+    "line": "माफ कर दो",
+    "expected": [
+      "forgiveness"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-116",
+    "line": "रास्ते जुदा",
+    "expected": [
+      "distance"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-117",
+    "line": "ख्वाब पूरे हों",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-118",
+    "line": "तेरे संग",
+    "expected": [
+      "together"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-119",
+    "line": "tum mere ho",
+    "expected": [
+      "belonging"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-120",
+    "line": "laut aao",
+    "expected": [
+      "reunion"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-121",
+    "line": "dil ki dhadkan",
+    "expected": [
+      "heartbeat"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-122",
+    "line": "nayi subah",
+    "expected": [
+      "hope"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "phrase-expanded-123",
+    "line": "maaf kar do",
+    "expected": [
+      "forgiveness"
+    ],
+    "cohort": "expanded-phrase",
+    "language": "mixed"
+  },
+  {
+    "id": "expanded-idiom-0",
+    "line": "ring me",
+    "expected": [],
+    "cohort": "expanded-idiom",
+    "language": "en"
+  },
+  {
+    "id": "expanded-idiom-1",
+    "line": "stamp out",
+    "expected": [],
+    "cohort": "expanded-idiom",
+    "language": "en"
+  },
+  {
+    "id": "expanded-idiom-2",
+    "line": "on the table",
+    "expected": [],
+    "cohort": "expanded-idiom",
+    "language": "en"
+  },
+  {
+    "id": "expanded-idiom-3",
+    "line": "a fork in the road",
+    "expected": [],
+    "cohort": "expanded-idiom",
+    "language": "en"
+  },
+  {
+    "id": "expanded-idiom-4",
+    "line": "face the truth",
+    "expected": [],
+    "cohort": "expanded-idiom",
+    "language": "en"
+  },
+  {
+    "id": "expanded-idiom-5",
+    "line": "hair of the dog",
+    "expected": [],
+    "cohort": "expanded-idiom",
+    "language": "en"
+  },
+  {
+    "id": "expanded-idiom-6",
+    "line": "raining cats and dogs",
+    "expected": [],
+    "cohort": "expanded-idiom",
+    "language": "en"
+  }
+]

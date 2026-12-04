@@ -1,0 +1,12 @@
+# Build output
+.build/
+dist/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+DerivedData/
+
+# Renders and review captures
+artifacts/
+
+# macOS
+.DS_Store
