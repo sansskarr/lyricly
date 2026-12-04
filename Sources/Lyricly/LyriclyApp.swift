@@ -886,6 +886,9 @@ final class LyricPlayer: ObservableObject {
             lastSpotifyTrack = track
             if isPlaying != track.isPlaying { isPlaying = track.isPlaying }
             playbackPosition = track.position
+            // The Music app gives no length for a song that is loaded but not yet playing, and lyrics found
+            // without one can be another version's. When the length arrives, they are looked for again.
+            let lengthArrived = !didChangeTrack && trackDuration <= 0 && track.duration > 0
             trackDuration = track.duration
             playbackAnchorDate = track.sampledAt
             // Two readings of the same playing song never agree to the hundredth of a second. Carry on from
@@ -905,6 +908,8 @@ final class LyricPlayer: ObservableObject {
                 visualTagRequestKey = ""
                 visualTagsCache.removeAll()
                 visualTags = ""
+                loadLyrics(for: track)
+            } else if lengthArrived {
                 loadLyrics(for: track)
             }
             persistSnapshot()

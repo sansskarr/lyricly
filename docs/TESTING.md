@@ -11,7 +11,7 @@ Lyricly is not yet signed with an Apple Developer ID, so macOS will refuse to op
 3. Open **System Settings ▸ Privacy & Security**, scroll down to the message about Lyricly, and click **Open Anyway**. Confirm with your password or Touch ID.
 4. Lyricly opens. From now on it opens normally.
 
-You need a Mac with Apple silicon (M1 or later) and macOS 14 or later. This build does not run on Intel Macs.
+You need macOS 14 or later. The build runs on Apple silicon and Intel Macs; it has had far more use on Apple silicon, so if you are on Intel, say so in your report.
 
 ## Connecting your music
 
@@ -26,7 +26,7 @@ If you clicked Don't Allow by mistake: System Settings ▸ Privacy & Security �
 - Songs in different languages, long lines, fast songs, songs with long instrumental breaks.
 - Are the words in time with the singing? If not, click the song's name (bottom left) and nudge the timing.
 - Full screen (Shift-Command-F), and the Now Playing card (click the cover, bottom left).
-- The screen saver: sidebar ▸ Screen saver ▸ Install, then choose Lyricly in System Settings. Keep Lyricly open. It may not load on your Mac yet; if it does not, that is worth knowing.
+- The screen saver: sidebar ▸ Screen saver ▸ Install, then choose Lyricly in System Settings. Keep Lyricly open. macOS may refuse to load it from this test build; Lyricly will say "macOS may block this test build" if so. Whether it loads for you or not is worth telling us.
 - The lock screen view: sidebar ▸ Lock screen ▸ Preview, then switch it on and lock your Mac with a song playing.
 
 ## Telling us what happened

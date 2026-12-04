@@ -95,10 +95,15 @@ struct StudioWindow: View {
     private var stageIsLifted: Bool { tour == .styles || tour == .customise }
 
     private func finishTour() {
+        // A first run ends with the sidebar open on the styles. A listener seeing the tour again keeps
+        // their window the way they had it.
+        let firstRun = !welcomeDone
         welcomeDone = true
         tourStep = -1
-        savedSidebarVisible = true
-        savedTab = SidebarTab.styles.rawValue
+        if firstRun {
+            savedSidebarVisible = true
+            savedTab = SidebarTab.styles.rawValue
+        }
     }
 
     var body: some View {
@@ -133,12 +138,17 @@ struct StudioWindow: View {
     private var stage: some View {
         ZStack {
             // With the sidebar open the chip below names the song; alone, the picture names it itself.
-            PerformanceStage(showsTrackIdentity: tour == nil && !panelOpen && !controlsShown && !LaunchOptions.isBare,
-                             forcesAnimation: tour != nil)
-                .scaleEffect(stageIsScenery ? 1.12 : (stageIsLifted ? 1.2 : 1))
-                .visualEffect { [lifted = stageIsLifted] content, proxy in content.offset(y: lifted ? -proxy.size.height * 0.10 : 0) }
-                .blur(radius: stageIsScenery ? 46 : 0)
-                .overlay(Color.black.opacity(stageIsScenery ? 0.5 : 0))
+            // The opening montage covers the whole window, so the song underneath is not drawn at all.
+            if tour == .welcome {
+                Color.black
+            } else {
+                PerformanceStage(showsTrackIdentity: tour == nil && !panelOpen && !controlsShown && !LaunchOptions.isBare,
+                                 forcesAnimation: tour != nil)
+                    .scaleEffect(stageIsScenery ? 1.12 : (stageIsLifted ? 1.2 : 1))
+                    .visualEffect { [lifted = stageIsLifted] content, proxy in content.offset(y: lifted ? -proxy.size.height * 0.10 : 0) }
+                    .blur(radius: stageIsScenery ? 46 : 0)
+                    .overlay(Color.black.opacity(stageIsScenery ? 0.5 : 0))
+            }
             stageControls
                 .opacity(controlsShown && tour == nil && !LaunchOptions.isBare ? 1 : 0)
                 .allowsHitTesting(tour == nil)
@@ -624,7 +634,9 @@ private struct ScreenSaverRow: View {
             Image(systemName: "display").font(.system(size: 15)).foregroundStyle(Chrome.secondary).frame(width: 22)
             VStack(alignment: .leading, spacing: 1) {
                 Text("Screen saver").font(.system(size: 12.5, weight: .semibold))
-                Text("Runs when your Mac is idle.").font(.system(size: 11)).foregroundStyle(Chrome.secondary)
+                Text(saver.mayBeBlocked ? "Installed, but macOS may block this test build." : "Runs when your Mac is idle.")
+                    .font(.system(size: 11)).foregroundStyle(saver.mayBeBlocked ? Chrome.caution : Chrome.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             Spacer(minLength: 4)
             if let install = saver.installTitle {

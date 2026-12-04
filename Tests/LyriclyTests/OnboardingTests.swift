@@ -64,6 +64,33 @@ import Testing
         #expect(ScreenSaverInstaller.state(bundled: shipped, installed: unknown) == .missing)
     }
 
+    @Test func aScreenSaverMacOSMayBlockIsToldApart() throws {
+        let root = FileManager.default.temporaryDirectory.appendingPathComponent("lyricly-quarantine-\(UUID().uuidString)")
+        defer { try? FileManager.default.removeItem(at: root) }
+        let bundle = try saver(root, build: "200")
+        #expect(!ScreenSaverInstaller.isQuarantined(bundle))
+        // The mark macOS puts on something that was downloaded.
+        let mark = Array("0081;00000000;Safari;".utf8)
+        #expect(setxattr(bundle.path, "com.apple.quarantine", mark, mark.count, 0, 0) == 0)
+        #expect(ScreenSaverInstaller.isQuarantined(bundle))
+        // Installing copies the bundle as it is; the mark is neither hidden nor removed.
+        let installed = root.appendingPathComponent("home/Screen Savers/\(ScreenSaverInstaller.fileName)")
+        try ScreenSaverInstaller.install(from: bundle, to: installed)
+        #expect(ScreenSaverInstaller.isQuarantined(installed))
+        #expect(!ScreenSaverInstaller.isQuarantined(root.appendingPathComponent("nothing here")))
+    }
+
+    @Test func aCoverIsOnlyAskedForTheSongItIsFor() {
+        // Titles go into the question as written, quotes and backslashes included.
+        #expect(SpotifyPlaybackProvider.quoted("Plain") == "\"Plain\"")
+        #expect(SpotifyPlaybackProvider.quoted("Say \"Hi\"") == "\"Say \\\"Hi\\\"\"")
+        #expect(SpotifyPlaybackProvider.quoted("AC\\DC") == "\"AC\\\\DC\"")
+        let script = SpotifyPlaybackProvider.artworkScript(title: "Say \"Hi\"")
+        #expect(script.contains("if name of current track is not \"Say \\\"Hi\\\"\" then return missing value"))
+        var error: NSDictionary?
+        #expect(NSAppleScript(source: script)?.compileAndReturnError(&error) == true, "\(String(describing: error))")
+    }
+
     /// `LYRICLY_TOUR_PROBE=<folder>` draws the window on every step of the tour, offscreen, for looking at.
     /// `LYRICLY_TOUR_SIZE=WxH` changes the window size.
     @Test func tourProbe() async throws {

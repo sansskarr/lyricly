@@ -63,6 +63,8 @@ private final class LockPanel: NSPanel {
     private var watch: Timer?
     private var raisedAt = Date()
     private var isPreview = false
+    /// Whether the main window was showing the Now Playing card before the lock view borrowed that setting.
+    private var stageWasMinimised: Bool?
 
     var isEnabled: Bool { UserDefaults.standard.bool(forKey: Self.settingKey) }
 
@@ -88,7 +90,9 @@ private final class LockPanel: NSPanel {
 
     private func raise(over lockScreen: Bool) {
         guard panel == nil, let player, let screen = NSScreen.main else { return }
-        // It opens as the card: the animation is one click on the cover away.
+        // It opens as the card: the animation is one click on the cover away. The main window shares this
+        // setting, so what it was is kept and put back when the lock view goes.
+        let wasMinimised = UserDefaults.standard.bool(forKey: "stageMinimised")
         UserDefaults.standard.set(true, forKey: "stageMinimised")
         let panel = LockPanel(contentRect: screen.frame, styleMask: [.borderless, .nonactivatingPanel], backing: .buffered, defer: false)
         panel.level = lockScreen ? NSWindow.Level(rawValue: Int(CGShieldingWindowLevel())) : .floating
@@ -105,8 +109,10 @@ private final class LockPanel: NSPanel {
         panel.orderFrontRegardless()
         if lockScreen, !LockScreenSpace.lift(panel) {
             panel.close()
+            UserDefaults.standard.set(wasMinimised, forKey: "stageMinimised")
             return
         }
+        stageWasMinimised = wasMinimised
         self.panel = panel
         isPreview = !lockScreen
         raisedAt = Date()
@@ -127,6 +133,10 @@ private final class LockPanel: NSPanel {
         panel?.orderOut(nil)
         panel?.close()
         panel = nil
+        if let stageWasMinimised {
+            UserDefaults.standard.set(stageWasMinimised, forKey: "stageMinimised")
+            self.stageWasMinimised = nil
+        }
     }
 }
 

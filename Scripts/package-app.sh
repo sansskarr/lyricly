@@ -11,8 +11,13 @@ saver_bundle="$project_root/dist/Lyricly Screen Saver.saver"
 build_number="$(date +%s)"
 signing_identity="${LYRICLY_SIGNING_IDENTITY:--}"
 
-swift build --package-path "$project_root" -c release
-release_bin="$(swift build --package-path "$project_root" -c release --show-bin-path)"
+# Built for Apple silicon and Intel together, so one download opens on either. LYRICLY_ARCHS="arm64"
+# builds for one alone, which is quicker.
+archs=(${=LYRICLY_ARCHS:-arm64 x86_64})
+arch_flags=()
+for arch in $archs; do arch_flags+=(--arch "$arch"); done
+swift build --package-path "$project_root" -c release $arch_flags
+release_bin="$(swift build --package-path "$project_root" -c release $arch_flags --show-bin-path)"
 build_product="$release_bin/Lyricly"
 test -x "$build_product"
 plutil -lint "$project_root/Config/Info.plist" "$project_root/Config/ScreenSaver-Info.plist" "$project_root/Config/Lyricly.entitlements"
@@ -42,7 +47,11 @@ else
 fi
 rm -rf "$saver_bundle"
 mkdir -p "$saver_bundle/Contents/MacOS" "$saver_bundle/Contents/Resources"
-swiftc -target "$(uname -m)-apple-macos14.0" -O -whole-module-optimization -emit-library -module-name LyriclyScreenSaver -framework AppKit -framework ScreenSaver -framework SwiftUI -Xlinker -bundle \
+mkdir -p "$shader_build"
+saver_slices=()
+for arch in $archs; do
+saver_slices+=("$shader_build/LyriclyScreenSaver-$arch")
+swiftc -target "$arch-apple-macos14.0" -O -whole-module-optimization -emit-library -module-name LyriclyScreenSaver -framework AppKit -framework ScreenSaver -framework SwiftUI -Xlinker -bundle \
   "$project_root/Sources/Lyricly/BrandIdentity.swift" \
   "$project_root/Sources/Lyricly/LyricSnapshot.swift" \
   "$project_root/Sources/Lyricly/SceneStyle.swift" \
@@ -86,7 +95,9 @@ swiftc -target "$(uname -m)-apple-macos14.0" -O -whole-module-optimization -emit
   "$project_root/Sources/Lyricly/LyricEffectCanvas.swift" \
   "$project_root/Sources/Lyricly/LyricSceneRenderer.swift" \
   "$project_root/Sources/LyriclyScreenSaver/LyriclyScreenSaverView.swift" \
-  -o "$saver_bundle/Contents/MacOS/LyriclyScreenSaver"
+  -o "$shader_build/LyriclyScreenSaver-$arch"
+done
+lipo -create $saver_slices -output "$saver_bundle/Contents/MacOS/LyriclyScreenSaver"
 cp "$project_root/Config/ScreenSaver-Info.plist" "$saver_bundle/Contents/Info.plist"
 plutil -replace CFBundleVersion -string "$build_number" "$saver_bundle/Contents/Info.plist"
 cp "$app_bundle/Contents/Resources/default.metallib" "$saver_bundle/Contents/Resources/default.metallib"

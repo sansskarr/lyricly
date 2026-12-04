@@ -15,7 +15,7 @@ Lyricly is a native Mac app that performs the lyrics of whatever you are playing
 
 ## Requirements
 
-- macOS 14 or later. The packaged build is for Apple silicon (M1 or later); it does not run on Intel Macs yet.
+- macOS 14 or later, on Apple silicon or Intel. The packaged build carries both; it has been used daily on Apple silicon and only launched in translation on the Intel side.
 - Spotify or the Music app, to follow real songs. A demo song plays otherwise.
 - To build: Xcode with the Metal toolchain (the shaders are compiled by `xcrun metal`), and Swift 6.
 
@@ -36,7 +36,7 @@ open dist/Lyricly.app
 
 `LYRICLY_UPDATE_INSTALLED_SAVER=0` builds without touching a screen saver that is already installed. Leave it off to update the installed one as part of packaging, or install it from inside the app (sidebar ▸ Screen saver ▸ Install).
 
-The package is signed ad hoc unless `LYRICLY_SIGNING_IDENTITY` names a certificate.
+The package is built for Apple silicon and Intel together (`LYRICLY_ARCHS="arm64"` builds one alone, which is quicker) and is signed ad hoc unless `LYRICLY_SIGNING_IDENTITY` names a certificate.
 
 ## Tests
 
@@ -81,8 +81,7 @@ Some tests are review aids that only run when asked, and write pictures to a fol
 
 ## Known limits
 
-- **Not notarised.** macOS blocks the first launch on another Mac until it is allowed in System Settings. The screen saver may not load on another Mac for the same reason.
-- **Apple silicon only.** The packaging script builds for the Mac it runs on.
+- **Not notarised.** macOS blocks the first launch on another Mac until it is allowed in System Settings. The screen saver may not load on another Mac for the same reason; when macOS has marked it that way, Lyricly says so instead of reporting it as simply installed.
 - **The screen saver needs the app open.** It performs what the app is playing.
 - **The lock screen view uses a private macOS interface.** It is off by default, has a Preview button, and may stop working in a future macOS.
 - **Lyrics depend on what exists.** Many songs have line timings only, and some have none. Word timings that turn out to be junk are refused.
@@ -93,11 +92,10 @@ Some tests are review aids that only run when asked, and write pictures to a fol
 
 1. A round with a few testers on their own Macs and their own music, and fixes from what they find.
 2. An Apple Developer ID, so the app and the screen saver are signed and notarised and open without a warning.
-3. A universal build, so it also runs on Intel Macs.
-4. Apple Music hardening: radio streams, transport controls, songs with no artwork.
-5. The lock screen view tried on more Macs and macOS versions.
-6. Lower processor use while a picture is moving.
-7. More scripts checked beyond English and Hindi.
+3. Apple Music hardening: radio streams, transport controls, songs with no artwork.
+4. The lock screen view tried on more Macs and macOS versions.
+5. Lower processor use while a picture is moving.
+6. More scripts checked beyond English and Hindi.
 
 ## Third-party
 

@@ -507,6 +507,10 @@ private struct FilmStyles: View {
             arrivedOn = player.scene
             focused = true
         }
+        // Skip leaves this scene without Back or Continue; a listener who only watched has still chosen nothing.
+        .onDisappear {
+            if surfing, let arrivedOn, player.scene != arrivedOn { player.scene = arrivedOn }
+        }
         .task {
             // The shop window: a new style every few seconds until the listener takes over.
             while !Task.isCancelled {
@@ -1001,6 +1005,13 @@ enum ScreenSaverInstaller {
         return ours > theirs ? .outdated : .current
     }
 
+    /// True when macOS has marked this bundle as downloaded and not yet cleared. A copy of an app that was
+    /// downloaded carries the mark, and until Lyricly is notarised macOS may refuse to load a marked screen
+    /// saver. Lyricly does not remove the mark: that is the protection working, and it says so instead.
+    static func isQuarantined(_ bundle: URL = installed) -> Bool {
+        getxattr(bundle.path, "com.apple.quarantine", nil, 0, 0, 0) >= 0
+    }
+
     /// Copies the screen saver into place. The copy is finished beside its destination and then swapped in,
     /// so a failed copy never leaves half a screen saver behind.
     static func install(from bundled: URL? = bundled, to installed: URL = installed) throws {
@@ -1026,6 +1037,9 @@ enum ScreenSaverInstaller {
 
     func refresh() { state = ScreenSaverInstaller.state() }
 
+    /// Installed, but marked by macOS in a way that may stop it loading. Said plainly rather than hidden.
+    var mayBeBlocked: Bool { state == .current && ScreenSaverInstaller.isQuarantined() }
+
     /// What the install button says, or nil when there is nothing to install.
     var installTitle: String? {
         switch state {
@@ -1039,7 +1053,10 @@ enum ScreenSaverInstaller {
         switch state {
         case .missing: "Install it, then choose Lyricly in System Settings. Keep Lyricly open: the screen saver performs whatever the app is playing."
         case .outdated: "A newer screen saver came with this version of Lyricly. Update it, then check Lyricly is still chosen in System Settings."
-        case .current: "Installed. Choose Lyricly in System Settings, and keep Lyricly open: the screen saver performs whatever the app is playing."
+        case .current:
+            mayBeBlocked
+                ? "Installed, but macOS may refuse to load it: this test build has not been checked by Apple yet. If the screen saver stays blank after you choose it in System Settings, that is why."
+                : "Installed. Choose Lyricly in System Settings, and keep Lyricly open: the screen saver performs whatever the app is playing."
         case .unavailable: "Choose Lyricly in System Settings. Keep Lyricly open: the screen saver performs whatever the app is playing."
         }
     }

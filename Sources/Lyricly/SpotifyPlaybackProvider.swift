@@ -75,13 +75,26 @@ enum SpotifyPlaybackError: LocalizedError, Equatable {
 final class SpotifyPlaybackProvider: @unchecked Sendable {
     private static let separator = "\u{1F}"
 
+    /// Every AppleScript runs here, one at a time. AppleScript is not safe to run from two threads at
+    /// once, and the reading of the song, the fetching of its cover and a press of Play can all fall due together.
+    private static let scripts = DispatchQueue(label: "xyz.lyricly.applescript", qos: .userInitiated)
+
+    private static func onScriptQueue<Value: Sendable>(_ work: @escaping @Sendable () -> Value) async -> Value {
+        await withCheckedContinuation { continuation in
+            scripts.async { continuation.resume(returning: work()) }
+        }
+    }
+
+    /// A piece of text as an AppleScript string literal.
+    static func quoted(_ text: String) -> String {
+        "\"" + text.replacingOccurrences(of: "\\", with: "\\\\").replacingOccurrences(of: "\"", with: "\\\"") + "\""
+    }
+
     /// Apple events can occasionally take hundreds of milliseconds (or longer)
     /// while the music app is changing tracks. Never execute them on SwiftUI's main
     /// actor or the entire app becomes unable to receive clicks.
     func readCurrentTrack(from service: MusicService = .spotify) async -> Result<SpotifyTrack, SpotifyPlaybackError> {
-        await Task.detached(priority: .userInitiated) {
-            Self.readCurrentTrackSynchronously(from: service)
-        }.value
+        await Self.onScriptQueue { Self.readCurrentTrackSynchronously(from: service) }
     }
 
     /// What a listener can ask of their music app from Lyricly's own controls.
@@ -89,11 +102,11 @@ final class SpotifyPlaybackProvider: @unchecked Sendable {
 
     /// Passes one of the three on. The music app is never launched for it: closed, nothing happens.
     func send(_ command: Command, to service: MusicService = .spotify) async {
-        await Task.detached(priority: .userInitiated) {
+        await Self.onScriptQueue {
             guard service.isRunning else { return }
             var error: NSDictionary?
             _ = NSAppleScript(source: "tell application \"\(service.appName)\" to \(command.rawValue)")?.executeAndReturnError(&error)
-        }.value
+        }
     }
 
     /// The question put to the music app. Spotify hands over a link to the cover; Music does not, so its
@@ -200,23 +213,29 @@ final class SpotifyPlaybackProvider: @unchecked Sendable {
     /// The cover of the song Music is playing, as the Music app itself holds it: asked for once a song and
     /// kept as a file. Songs streamed from the catalogue often have none here; `CoverLookup` covers those.
     func localArtwork(title: String, artist: String, album: String) async -> URL? {
-        await Task.detached(priority: .utility) { () -> URL? in
+        await Self.onScriptQueue { () -> URL? in
             guard MusicService.appleMusic.isRunning else { return nil }
-            let script = """
-            if application "Music" is not running then return missing value
-            tell application "Music"
-                with timeout of 5 seconds
-                if player state is stopped then return missing value
-                if (count of artworks of current track) is 0 then return missing value
-                return raw data of artwork 1 of current track
-                end timeout
-            end tell
-            """
             var error: NSDictionary?
-            guard let data = NSAppleScript(source: script)?.executeAndReturnError(&error).data, data.count > 256,
+            guard let data = NSAppleScript(source: Self.artworkScript(title: title))?.executeAndReturnError(&error).data, data.count > 256,
                   NSImage(data: data) != nil else { return nil }
             return CoverLookup.store(data, for: CoverLookup.key(title: title, artist: artist, album: album))
-        }.value
+        }
+    }
+
+    /// Asks for the cover only if Music is still on the song it is wanted for: by the time the question
+    /// is put, the listener may have skipped on, and the next song's cover is not this song's.
+    static func artworkScript(title: String) -> String {
+        """
+        if application "Music" is not running then return missing value
+        tell application "Music"
+            with timeout of 5 seconds
+            if player state is stopped then return missing value
+            if name of current track is not \(quoted(title)) then return missing value
+            if (count of artworks of current track) is 0 then return missing value
+            return raw data of artwork 1 of current track
+            end timeout
+        end tell
+        """
     }
 }
 
