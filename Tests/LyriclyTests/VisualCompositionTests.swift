@@ -142,13 +142,6 @@ import Testing
         #expect(TypeStrike.count(letters: 4, progress: .nan) == 0)
     }
 
-    @Test func ballLandsOnEveryWordBoundary() {
-        #expect(KaraokeBall.hop(progress: 0) == 0)
-        #expect(abs(KaraokeBall.hop(progress: 1)) < 0.0001)
-        #expect(KaraokeBall.hop(progress: 0.5) == 1)
-        #expect(KaraokeBall.hop(progress: .nan) == 0)
-    }
-
     @Test func everyStyleDescribesItselfAndDecodes() throws {
         for style in SceneStyle.allCases {
             #expect(!style.name.isEmpty && !style.description.isEmpty && style.colors.count == 2)

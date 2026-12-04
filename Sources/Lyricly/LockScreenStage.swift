@@ -51,8 +51,8 @@ private final class LockPanel: NSPanel {
 }
 
 /// Lyrics on the lock screen. When the Mac locks with music on, a window is raised over the lock screen
-/// with what is playing; clicking the cover opens the lyric animation and clicking it again puts it
-/// away. The first key pressed, the Unlock button, or the Mac unlocking takes the window away, so the
+/// showing what the listener last chose: the lyric animation, or the Now Playing card. The cover in the
+/// bottom corner puts the animation away, and the album on the card brings it back. The first key pressed, the Unlock button, or the Mac unlocking takes the window away, so the
 /// password field is never out of reach.
 @MainActor final class LockScreenController {
     static let shared = LockScreenController()
@@ -63,8 +63,6 @@ private final class LockPanel: NSPanel {
     private var watch: Timer?
     private var raisedAt = Date()
     private var isPreview = false
-    /// Whether the main window was showing the Now Playing card before the lock view borrowed that setting.
-    private var stageWasMinimised: Bool?
 
     var isEnabled: Bool { UserDefaults.standard.bool(forKey: Self.settingKey) }
 
@@ -90,10 +88,8 @@ private final class LockPanel: NSPanel {
 
     private func raise(over lockScreen: Bool) {
         guard panel == nil, let player, let screen = NSScreen.main else { return }
-        // It opens as the card: the animation is one click on the cover away. The main window shares this
-        // setting, so what it was is kept and put back when the lock view goes.
-        let wasMinimised = UserDefaults.standard.bool(forKey: "stageMinimised")
-        UserDefaults.standard.set(true, forKey: "stageMinimised")
+        // It opens the way the listener last had it: the lyric animation or the Now Playing card. The choice
+        // is one setting, shared with the main window, and whatever they switch to here is remembered too.
         let panel = LockPanel(contentRect: screen.frame, styleMask: [.borderless, .nonactivatingPanel], backing: .buffered, defer: false)
         panel.level = lockScreen ? NSWindow.Level(rawValue: Int(CGShieldingWindowLevel())) : .floating
         panel.canBecomeVisibleWithoutLogin = true
@@ -109,10 +105,8 @@ private final class LockPanel: NSPanel {
         panel.orderFrontRegardless()
         if lockScreen, !LockScreenSpace.lift(panel) {
             panel.close()
-            UserDefaults.standard.set(wasMinimised, forKey: "stageMinimised")
             return
         }
-        stageWasMinimised = wasMinimised
         self.panel = panel
         isPreview = !lockScreen
         raisedAt = Date()
@@ -133,10 +127,6 @@ private final class LockPanel: NSPanel {
         panel?.orderOut(nil)
         panel?.close()
         panel = nil
-        if let stageWasMinimised {
-            UserDefaults.standard.set(stageWasMinimised, forKey: "stageMinimised")
-            self.stageWasMinimised = nil
-        }
     }
 }
 

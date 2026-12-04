@@ -1,17 +1,9 @@
 import SwiftUI
 import AppKit
 
-/// Where the bouncing ball is: it lands on each word exactly as that word begins.
-enum KaraokeBall {
-    /// Height of the hop above the word tops, 0 at each landing.
-    static func hop(progress: Double) -> Double {
-        guard progress.isFinite else { return 0 }
-        return sin(.pi * min(1, max(0, progress)))
-    }
-}
-
-/// A late-night karaoke tape: a synth sunset behind, outlined lyrics that fill as they are sung,
-/// and a ball that bounces from word to word on the beat of the lyric.
+/// A late-night karaoke tape: a synth sunset behind, and outlined lyrics that fill with colour exactly
+/// as far as they have been sung. There used to be a bouncing ball as well; it was taken out, because
+/// the fill already says where the song is.
 struct KaraokeScene: View {
     let current: String
     let next: String
@@ -128,7 +120,7 @@ struct KaraokeScene: View {
                                            startPoint: .zero, endPoint: CGPoint(x: 0, y: size.height)))
     }
 
-    // MARK: Lyrics and ball
+    // MARK: Lyrics
 
     private func face(_ size: CGFloat) -> NSFont {
         StyleKit.roomFace(typography, size: size, weight: .heavy, natural: .rounded)
@@ -171,40 +163,6 @@ struct KaraokeScene: View {
             wipe.fill(word.path, with: .linearGradient(Gradient(colors: [StyleKit.mix(fillInk, .white, 0.35), fillInk, StyleKit.mix(fillInk, hot, 0.45)]),
                                                        startPoint: CGPoint(x: 0, y: word.frame.minY), endPoint: CGPoint(x: 0, y: word.frame.maxY)))
         }
-        ball(c, layout.words, size: layout.size)
-    }
-
-    private func ball(_ c: GraphicsContext, _ words: [StyleKit.PlacedWord], size: CGFloat) {
-        guard !words.isEmpty else { return }
-        let time = clock
-        let index = min(max(0, activeWord), words.count - 1)
-        let from = words[index].frame
-        let to = words[min(words.count - 1, index + 1)].frame
-        let begun = time.since(0) >= 0
-        let progress = begun ? time.progress(index) : 0
-        // The ball travels during the hop and arrives exactly on the next word's first beat.
-        let glide = still ? 0 : progress * progress * (3 - 2 * progress)
-        let lift = still ? 0 : KaraokeBall.hop(progress: progress)
-        let x = from.midX + (to.midX - from.midX) * (index + 1 < words.count ? glide : 0)
-        let rest = from.minY + (to.minY - from.minY) * (index + 1 < words.count ? glide : 0) - size * 0.31
-        let y = rest - lift * size * 0.62
-        let radius = size * 0.155
-        // A squash on landing sells the weight.
-        let squash = still ? 0 : max(0, 1 - progress / 0.12) * (begun ? 0.22 : 0)
-        var shadow = c
-        shadow.opacity = 0.35 * (1 - lift * 0.7)
-        shadow.fill(Path(ellipseIn: CGRect(x: x - radius * (1.1 - lift * 0.4), y: rest + radius * 0.75, width: radius * (2.2 - lift * 0.8), height: radius * 0.5)),
-                    with: .color(.black))
-        let rect = CGRect(x: x - radius * (1 + squash), y: y - radius * (1 - squash) + radius * squash,
-                          width: radius * 2 * (1 + squash), height: radius * 2 * (1 - squash))
-        c.drawLayer { layer in
-            layer.blendMode = .plusLighter
-            layer.addFilter(.blur(radius: radius * 0.9)); layer.opacity = 0.7
-            layer.fill(Path(ellipseIn: rect), with: .color(fillInk))
-        }
-        c.fill(Path(ellipseIn: rect), with: .radialGradient(Gradient(colors: [.white, fillInk, StyleKit.mix(fillInk, hot, 0.6)]),
-                                                            center: CGPoint(x: rect.minX + rect.width * 0.36, y: rect.minY + rect.height * 0.30),
-                                                            startRadius: 0, endRadius: radius * 1.5))
     }
 
     // MARK: On-screen display and the tube itself

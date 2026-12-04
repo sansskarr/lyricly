@@ -109,6 +109,10 @@ import Testing
             try data.write(to: directory.appendingPathComponent(name))
         }
         let only = ProcessInfo.processInfo.environment["LYRICLY_TOUR_ONLY"]
+        // `LYRICLY_TOUR_CARD=1` draws with the Now Playing card chosen instead of the visuals.
+        let card = ProcessInfo.processInfo.environment["LYRICLY_TOUR_CARD"] != nil
+        UserDefaults.standard.set(card, forKey: "stageMinimised")
+        defer { UserDefaults.standard.removeObject(forKey: "stageMinimised") }
         for step in TourStep.allCases where only == nil || only == step.slug {
             UserDefaults.standard.set(step.rawValue, forKey: "tourStep")
             let host = NSHostingView(rootView: StudioWindow().environmentObject(player).frame(width: size.width, height: size.height))
@@ -124,7 +128,7 @@ import Testing
             } else {
                 // Thumbnails are drawn a little after the strip asks for them.
                 try await Task.sleep(for: .seconds(step == .styles ? 2.6 : 2.0))
-                try capture(host, "tour-\(step.rawValue)-\(step.slug).png")
+                try capture(host, "tour-\(step.rawValue)-\(step.slug)\(card ? "-card" : "").png")
             }
             window.contentView = nil
         }

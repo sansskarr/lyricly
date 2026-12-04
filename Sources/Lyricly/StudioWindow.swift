@@ -92,7 +92,7 @@ struct StudioWindow: View {
     private var stageIsScenery: Bool { tour == .music || tour == .beyond || tour == .ready }
 
     /// Scenes with a console along the foot of the window: the picture is lifted clear of it.
-    private var stageIsLifted: Bool { tour == .styles || tour == .customise }
+    private var stageIsLifted: Bool { tour == .styles || tour == .customise || tour == .views }
 
     private func finishTour() {
         // A first run ends with the sidebar open on the styles. A listener seeing the tour again keeps
@@ -143,7 +143,9 @@ struct StudioWindow: View {
                 Color.black
             } else {
                 PerformanceStage(showsTrackIdentity: tour == nil && !panelOpen && !controlsShown && !LaunchOptions.isBare,
-                                 forcesAnimation: tour != nil)
+                                 // The tour shows the animation whatever was chosen, except in the scene that
+                                 // teaches the choice itself.
+                                 forcesAnimation: tour != nil && tour != .views)
                     .scaleEffect(stageIsScenery ? 1.12 : (stageIsLifted ? 1.2 : 1))
                     .visualEffect { [lifted = stageIsLifted] content, proxy in content.offset(y: lifted ? -proxy.size.height * 0.10 : 0) }
                     .blur(radius: stageIsScenery ? 46 : 0)

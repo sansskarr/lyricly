@@ -9,11 +9,11 @@ import AppKit
 /// that tilt under the pointer; and the last scene lifts like a curtain onto the app itself. Every control
 /// is a real one, acting on the real picture.
 enum TourStep: Int, CaseIterable, Identifiable {
-    case welcome, music, styles, customise, beyond, ready
+    case welcome, music, styles, customise, views, beyond, ready
 
     var id: Int { rawValue }
     /// The scenes after the opening montage.
-    static let guided: [TourStep] = [.music, .styles, .customise, .beyond, .ready]
+    static let guided: [TourStep] = [.music, .styles, .customise, .views, .beyond, .ready]
 
     /// `--section tour-<slug>` opens the window on that step, for review.
     var slug: String {
@@ -22,6 +22,7 @@ enum TourStep: Int, CaseIterable, Identifiable {
         case .music: "music"
         case .styles: "styles"
         case .customise: "customise"
+        case .views: "views"
         case .beyond: "beyond"
         case .ready: "ready"
         }
@@ -33,6 +34,7 @@ enum TourStep: Int, CaseIterable, Identifiable {
         case .music: "Start with your music"
         case .styles: "Choose how it performs"
         case .customise: "Make it yours"
+        case .views: "Two ways to watch"
         case .beyond: "Beyond the window"
         case .ready: "You\u{2019}re set"
         }
@@ -61,8 +63,9 @@ struct OnboardingFilm: View {
                     case .welcome: FilmOpening(begin: { go(.music) }, skip: finish)
                     case .music: FilmMusic(compact: compact, next: { go(.styles) })
                     case .styles: FilmStyles(thumbnails: thumbnails, compact: compact, back: { go(.music) }, next: { go(.customise) })
-                    case .customise: FilmLook(compact: compact, back: { go(.styles) }, next: { go(.beyond) })
-                    case .beyond: FilmBeyond(thumbnails: thumbnails, compact: compact, back: { go(.customise) }, next: { go(.ready) })
+                    case .customise: FilmLook(compact: compact, back: { go(.styles) }, next: { go(.views) })
+                    case .views: FilmViews(compact: compact, back: { go(.customise) }, next: { go(.beyond) })
+                    case .beyond: FilmBeyond(thumbnails: thumbnails, compact: compact, back: { go(.views) }, next: { go(.ready) })
                     case .ready: FilmFinale(compact: compact, back: { go(.beyond) }, finish: finish)
                     }
                 }
@@ -739,6 +742,99 @@ private struct LetterChip: View {
         .help(face.name)
         .accessibilityLabel(face.name)
         .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+}
+
+// MARK: Views
+
+/// The two ways to watch, learned by doing it: the cover puts the animation away for the Now Playing
+/// card, and the album on the card brings the animation back. This is the real switch, on the real
+/// picture, and what the listener leaves it on is what they keep.
+private struct FilmViews: View {
+    @EnvironmentObject private var player: LyricPlayer
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @AppStorage("stageMinimised") private var showingCard = false
+    let compact: Bool
+    let back: () -> Void
+    let next: () -> Void
+    @State private var pulse = false
+    @State private var hovered = false
+
+    var body: some View {
+        VStack(spacing: 0) {
+            Spacer(minLength: 0)
+            HStack(alignment: .center, spacing: compact ? 16 : 24) {
+                coverSwitch
+                VStack(alignment: .leading, spacing: 6) {
+                    Kicker(text: showingCard ? "Two ways to watch \u{00B7} Now Playing" : "Two ways to watch \u{00B7} the visuals")
+                    KineticLine(text: showingCard ? "Click the album." : "Click the cover.", size: compact ? 28 : 36, alignment: .leading)
+                        .id(showingCard)
+                    Text(showingCard
+                         ? "That is Now Playing: the song, the lyric in lines, and play, pause and skip. The album above, or the cover here, brings the visuals back."
+                         : "The cover puts the visuals away and shows what is playing, with play, pause and skip. Try it.")
+                        .font(.system(size: 12.5)).foregroundStyle(Color.white.opacity(0.7))
+                        .lineSpacing(2).fixedSize(horizontal: false, vertical: true)
+                        .frame(maxWidth: 470, alignment: .leading)
+                    Text("In the app the cover sits bottom left, beside the song\u{2019}s name. In full screen and on the lock screen it is the small cover in the bottom corner. Whichever you leave it on is remembered.")
+                        .font(.system(size: 11.5)).foregroundStyle(Color.white.opacity(0.46))
+                        .lineSpacing(2).fixedSize(horizontal: false, vertical: true)
+                        .frame(maxWidth: 470, alignment: .leading)
+                        .padding(.top, 2)
+                }
+                Spacer(minLength: 0)
+                HStack(spacing: 8) {
+                    FilmButton(title: "Back", prominent: false, action: back)
+                    FilmButton(title: "Continue", action: next).keyboardShortcut(.defaultAction)
+                }
+            }
+            .padding(compact ? 16 : 20)
+            .modifier(FilmGlass())
+            .padding(.horizontal, compact ? 14 : 22).padding(.bottom, compact ? 14 : 22)
+        }
+        .onAppear { pulse = true }
+        .animation(reduceMotion ? nil : .spring(response: 0.5, dampingFraction: 0.85), value: showingCard)
+    }
+
+    /// The cover, as it appears on the app's own chip, large enough to be the thing to press.
+    private var coverSwitch: some View {
+        let side: CGFloat = compact ? 76 : 96
+        return Button { showingCard.toggle() } label: {
+            ZStack {
+                // A ring going out from it: this is the thing to press.
+                RoundedRectangle(cornerRadius: side * 0.2, style: .continuous)
+                    .stroke(Color.white.opacity(0.5), lineWidth: 1.5)
+                    .frame(width: side, height: side)
+                    .scaleEffect(pulse && !reduceMotion ? 1.34 : 1)
+                    .opacity(pulse && !reduceMotion ? 0 : 0.9)
+                    .animation(reduceMotion ? nil : .easeOut(duration: 1.7).repeatForever(autoreverses: false), value: pulse)
+                Group {
+                    if player.spotifyIsConnected, let url = player.artworkURL {
+                        AsyncImage(url: url) { $0.resizable().scaledToFill() } placeholder: { DemoCover() }
+                    } else {
+                        DemoCover()
+                    }
+                }
+                .frame(width: side, height: side)
+                .clipShape(RoundedRectangle(cornerRadius: side * 0.17, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: side * 0.17, style: .continuous).stroke(Color.white.opacity(hovered ? 0.9 : 0.3), lineWidth: hovered ? 2 : 1))
+                .overlay(alignment: .bottomTrailing) {
+                    // The same mark the chip carries: which way the cover will take you.
+                    Image(systemName: showingCard ? "arrow.up.left.and.arrow.down.right" : "arrow.down.right.and.arrow.up.left")
+                        .font(.system(size: 11, weight: .bold)).foregroundStyle(.white)
+                        .frame(width: 24, height: 24).background(Color.black.opacity(0.7), in: Circle())
+                        .offset(x: 6, y: 6)
+                }
+                .shadow(color: .black.opacity(0.5), radius: 16, y: 8)
+                .scaleEffect(hovered ? 1.05 : 1)
+            }
+            .frame(width: side * 1.36, height: side * 1.36)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(PressableStyle())
+        .onHover { hovered = $0 }
+        .animation(.spring(response: 0.3, dampingFraction: 0.7), value: hovered)
+        .help(showingCard ? "Bring the lyric animation back" : "Put the animation away and show what is playing")
+        .accessibilityLabel(showingCard ? "Show the lyric animation" : "Show now playing")
     }
 }
 
